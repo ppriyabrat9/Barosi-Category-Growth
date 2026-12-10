@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barosi Growth Plan</title>
+<meta name="description" content="A D2C growth and key-account plan for Barosi, by Preetam Priyabrat.">
+<link rel="icon" href="assets/img/p-desi1l.jpg">
+<link rel="preload" href="assets/fonts2/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts2/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bricolage";font-weight:600;font-display:swap;src:url(assets/fonts2/bricolage-grotesque-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage";font-weight:700;font-display:swap;src:url(assets/fonts2/bricolage-grotesque-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage";font-weight:800;font-display:swap;src:url(assets/fonts2/bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(assets/fonts2/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url(assets/fonts2/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(assets/fonts2/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:700;font-display:swap;src:url(assets/fonts2/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:800;font-display:swap;src:url(assets/fonts2/inter-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:600;font-display:swap;src:url(assets/fonts2/caveat-latin-600-normal.woff2) format("woff2")}
+
+:root{
+ --cream:#FFF7E6; --paper:#F7EBCB; --card:#FFFDF6;
+ --choc:#3A1B0B; --choc2:#55290F; --brown:#8C4A16;
+ --terra:#BB3D25; --terra2:#9A2E19; --amber:#B25601;
+ --mustard:#F2C230; --mustard2:#FBE29A; --maroon:#6E1F2A;
+ --ink:#1E1915; --muted:#5A4A3C; --line:#E4D3AE; --green:#3F6212; --greenbg:#E6F0D2; --redbg:#FBE1D9;
+ --fd:"Bricolage","Inter",system-ui,sans-serif; --fb:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --fh:"Caveat","Comic Sans MS",cursive;
+ --g:clamp(16px,2.4vw,40px); --w:1600px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font-family:var(--fb);font-size:17px;line-height:1.55;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:6px}
+b,strong{font-weight:700;color:var(--choc)}
+.hl{background:linear-gradient(transparent 55%,var(--mustard2) 55%);font-weight:700;color:var(--choc);padding:0 2px}
+.wrap{width:min(var(--w),100% - 2*var(--g));margin:0 auto}
+h1,h2,h3,h4{font-family:var(--fd);color:var(--choc);letter-spacing:-.015em;line-height:1.05}
+h2{font-size:clamp(32px,3.6vw,54px);font-weight:800}
+h2 em{font-style:normal;color:var(--terra);display:block}
+h3{font-size:clamp(20px,1.6vw,25px);font-weight:700;line-height:1.15}
+h4{font-size:18px;font-weight:700}
+p{max-width:72ch}
+.note{font-family:var(--fh);font-size:22px;color:var(--terra);line-height:1.1}
+.src{font-size:13px;color:var(--muted)}
+.est{display:inline-block;font-size:12px;font-weight:700;background:var(--mustard2);color:var(--choc);border-radius:99px;padding:1px 8px;vertical-align:2px}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--choc);color:#FCE9C2;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:62px}
+.top .logo{height:26px;width:auto;flex:none}
+.views{display:flex;gap:4px;background:rgba(255,255,255,.08);border-radius:12px;padding:4px;flex:none}
+.views button{font-family:var(--fd);font-weight:700;font-size:15.5px;padding:7px 14px;border-radius:9px;color:#FCE9C2;white-space:nowrap}
+.views button[aria-selected="true"]{background:var(--mustard);color:var(--choc)}
+.secnav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.secnav::-webkit-scrollbar{display:none}
+.secnav a{font-size:13.5px;font-weight:600;text-decoration:none;color:#E9D2A6;padding:6px 8px;border-radius:8px;white-space:nowrap}
+.secnav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.secnav a.on{color:var(--mustard)}
+.top .cta{flex:none;font-family:var(--fd);font-weight:700;font-size:15px;background:var(--terra);color:#fff;text-decoration:none;padding:8px 14px;border-radius:10px}
+.prog{position:absolute;left:0;bottom:0;height:3px;background:var(--mustard);width:0}
+.ticker{background:var(--mustard);color:var(--choc);overflow:hidden;white-space:nowrap;font-weight:700;font-size:15px;border-bottom:2px solid var(--choc)}
+.ticker div{display:inline-flex;gap:40px;padding:8px 0;animation:tick 60s linear infinite}
+.ticker span::before{content:"●";margin-right:12px;color:var(--terra);font-size:10px;vertical-align:2px}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none}}
+@media (max-width:1180px){.secnav{display:none}.top .cta{margin-left:auto}}
+@media (max-width:640px){.top .wrap{gap:10px;height:56px}.top .logo{display:none}.views button{font-size:13.5px;padding:6px 9px}.top .cta{display:none}.views{margin:0 auto}}
+
+/* hero */
+.hero{padding:34px 0 0;background:radial-gradient(1200px 500px at 85% -10%,rgba(242,194,48,.35),transparent 60%),var(--cream)}
+.hero .hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,48px);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--choc);background:var(--card);border:2px solid var(--choc);border-radius:99px;padding:5px 14px;margin-bottom:14px}
+.kick i{width:9px;height:9px;border-radius:50%;background:var(--terra)}
+.hero h1{font-size:clamp(38px,4.6vw,72px);font-weight:800;line-height:.98;letter-spacing:-.03em}
+.hero h1 span{color:var(--terra)}
+.hero h1 mark{background:var(--choc);color:var(--mustard);padding:0 .14em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero .lede{font-size:clamp(17px,1.35vw,21px);color:var(--muted);margin:16px 0 22px;max-width:60ch}
+.hero .lede b{color:var(--choc)}
+.choose{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.choice{text-align:left;background:var(--card);border:2.5px solid var(--choc);border-radius:18px;padding:16px 18px;box-shadow:6px 6px 0 var(--choc);transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column;gap:6px}
+.choice:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--choc)}
+.choice:active{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--choc)}
+.choice .n{font-family:var(--fd);font-weight:800;font-size:15px;color:var(--terra)}
+.choice b{font-family:var(--fd);font-size:clamp(21px,1.8vw,28px);font-weight:800;line-height:1.05}
+.choice ul{list-style:none;display:grid;gap:3px;margin-top:4px}
+.choice li{font-size:14.5px;color:var(--muted);padding-left:16px;position:relative}
+.choice li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:2px;background:var(--mustard)}
+.choice em{font-style:normal;margin-top:auto;padding-top:6px;font-weight:700;font-size:14.5px;color:var(--terra)}
+.choice.alt{background:var(--choc);color:#FCE9C2}
+.choice.alt b{color:#fff}.choice.alt li{color:#E9D2A6}.choice.alt .n,.choice.alt em{color:var(--mustard)}
+.collage{position:relative;aspect-ratio:1/.95;max-height:520px;max-width:560px;margin-left:auto;width:100%}
+.collage .ph{position:absolute;border-radius:20px;overflow:hidden;border:3px solid var(--card);box-shadow:0 20px 40px -18px rgba(58,27,11,.55)}
+.collage .ph img{width:100%;height:100%;object-fit:cover}
+.collage .p1{left:0;top:4%;width:56%;aspect-ratio:1;transform:rotate(-3deg)}
+.collage .p2{right:0;top:0;width:46%;aspect-ratio:1;transform:rotate(4deg)}
+.collage .p3{left:20%;bottom:0;width:50%;aspect-ratio:1;transform:rotate(2deg)}
+.collage .p4{right:2%;bottom:8%;width:34%;aspect-ratio:1;transform:rotate(-5deg)}
+.postcard{position:absolute;left:-4%;bottom:4%;background:#FFF9EA;border:2px dashed var(--terra);border-radius:8px;padding:10px 14px;transform:rotate(-4deg);box-shadow:0 10px 26px -12px rgba(0,0,0,.45);max-width:250px}
+.postcard p{font-family:var(--fh);font-size:22px;line-height:1.05;color:var(--choc)}
+.stampmk{position:absolute;right:-34px;top:-40px;width:84px;height:84px;border:3px solid var(--maroon);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--maroon);font-family:var(--fd);font-weight:800;line-height:1;transform:rotate(14deg);background:rgba(255,249,234,.85)}
+.stampmk small{font-size:9px;letter-spacing:.06em}
+.stampmk b{font-size:17px;color:var(--maroon)}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:28px;padding-bottom:28px}
+.kpi{background:var(--card);border:2px solid var(--choc);border-radius:16px;padding:12px 14px}
+.kpi b{display:block;font-family:var(--fd);font-weight:800;font-size:clamp(26px,2.4vw,38px);line-height:1;color:var(--choc);letter-spacing:-.02em}
+.kpi b.t{color:var(--terra)}
+.kpi span{display:block;margin-top:6px;font-size:14px;line-height:1.3;color:var(--muted);font-weight:500}
+@media (max-width:1100px){.hero .hgrid{grid-template-columns:1fr}.collage{max-width:560px;margin:0 auto}.kpis{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.choose{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.postcard{max-width:190px}.postcard p{font-size:18px}}
+
+/* view banner */
+.vbanner{background:var(--choc);color:#FCE9C2;padding:22px 0;border-top:3px solid var(--mustard)}
+.vbanner .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.vbanner .num{font-family:var(--fd);font-weight:800;font-size:clamp(54px,6vw,92px);line-height:.85;color:var(--mustard)}
+.vbanner h2{color:#fff;font-size:clamp(28px,3vw,44px)}
+.vbanner p{color:#E9D2A6;font-size:17px;margin-top:4px}
+.vbanner .sw{margin-left:auto;font-family:var(--fd);font-weight:700;font-size:16px;color:var(--choc);background:var(--mustard);border-radius:12px;padding:10px 16px;text-decoration:none}
+.view[hidden]{display:none}
+
+/* sections */
+.sec{padding:clamp(40px,4.5vw,72px) 0}
+.sec.paper{background:var(--paper)}
+.sec.dark{background:var(--choc);color:#F6E3BE}
+.sec.dark h2,.sec.dark h3,.sec.dark h4,.sec.dark b{color:#fff}
+.sec.dark h2 em{color:var(--mustard)}
+.sec.dark .src,.sec.dark .muted{color:#D9BE93}
+.sh{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:end;margin-bottom:26px}
+.sh .tag{display:inline-block;font-weight:800;font-size:14px;color:var(--terra);margin-bottom:10px}
+.dark .sh .tag{color:var(--mustard)}
+.sh .lede{font-size:18px;color:var(--muted);line-height:1.55}
+.dark .sh .lede{color:#E9D2A6}
+.sh .lede b{color:var(--choc)}.dark .sh .lede b{color:#fff}
+@media (max-width:900px){.sh{grid-template-columns:1fr;gap:12px}}
+.muted{color:var(--muted)}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:1200px){.g5{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.g3,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.g2,.g3,.g4,.g5{grid-template-columns:1fr}}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px 20px}
+.card.k{border-color:var(--choc);box-shadow:5px 5px 0 var(--choc)}
+.dark .card{background:#4A2412;border-color:rgba(242,194,48,.28);color:#F6E3BE}
+.dark .card.k{border-color:var(--mustard);box-shadow:5px 5px 0 var(--mustard)}
+.card h3{margin-bottom:8px}
+.ul{list-style:none;display:grid;gap:8px}
+.ul li{padding-left:20px;position:relative;font-size:16px}
+.ul li::before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:3px;background:var(--terra)}
+.ul.gd li::before{background:var(--green)}
+.dark .ul li::before{background:var(--mustard)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--fd);font-weight:700;font-size:16px;padding:10px 18px;border-radius:12px;background:var(--terra);color:#fff;text-decoration:none;border:2px solid var(--terra)}
+.btn:hover{background:var(--terra2);border-color:var(--terra2)}
+.btn.o{background:transparent;color:var(--choc);border-color:var(--choc)}
+.btn.o:hover{background:var(--mustard)}
+.dark .btn.o{color:#fff;border-color:#fff}.dark .btn.o:hover{background:rgba(255,255,255,.1)}
+.lk{font-weight:700;color:var(--terra);text-decoration:underline;text-underline-offset:3px;font-size:15px}
+.dark .lk{color:var(--mustard)}
+
+/* findings */
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.find{background:var(--card);border:2.5px solid var(--choc);border-radius:20px;padding:20px 22px;box-shadow:6px 6px 0 var(--choc);display:flex;flex-direction:column;gap:10px}
+.find .no{font-weight:800;font-size:14px;color:var(--terra)}
+.find .big{font-family:var(--fd);font-weight:800;font-size:clamp(46px,4.6vw,76px);line-height:.9;color:var(--terra);letter-spacing:-.03em}
+.find .what{font-size:15px;color:var(--muted);font-weight:500}
+.find h3{font-size:clamp(20px,1.7vw,24px)}
+.find p{font-size:16px}
+.move{margin-top:auto;background:var(--paper);border-radius:12px;padding:12px 14px;border-left:5px solid var(--terra)}
+.move small{display:block;font-weight:800;font-size:12.5px;color:var(--terra);letter-spacing:.02em}
+.move p{font-size:15.5px;font-weight:600;color:var(--choc)}
+@media (max-width:1000px){.finds{grid-template-columns:1fr}}
+
+/* storefront grid */
+.store{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media (max-width:1300px){.store{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:980px){.store{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.store{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.pcard{background:var(--card);border:2px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pcard .im{position:relative;aspect-ratio:1/1;background:#EADCB7}
+.pcard .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:8px;top:8px;font-size:12px;font-weight:800;border-radius:8px;padding:3px 8px;background:var(--choc);color:var(--mustard)}
+.badge.red{background:var(--terra);color:#fff}
+.badge.r{left:auto;right:8px;background:#fff;color:var(--choc)}
+.pcard .bd{padding:12px 13px 13px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pcard h4{font-size:16.5px;line-height:1.2}
+.prow{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px}
+.prow b{font-family:var(--fd);font-size:22px;font-weight:800}
+.prow .vs{font-size:13.5px;color:var(--muted)}
+.prow .up{color:var(--terra);font-weight:800}
+.prow .dn{color:var(--green);font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:12.5px;font-weight:700;border-radius:99px;padding:2px 9px;background:var(--paper);color:var(--choc)}
+.chip.bad{background:var(--redbg);color:var(--terra2)}
+.chip.good{background:var(--greenbg);color:var(--green)}
+.pcard .flag{margin-top:auto;font-size:14px;line-height:1.4;color:var(--ink);border-top:1.5px dashed var(--line);padding-top:8px}
+
+/* scorecard */
+.score{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media (max-width:1250px){.score{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.score{grid-template-columns:1fr}}
+.sc{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.sc .lvl{display:flex;justify-content:space-between;align-items:center}
+.sc .lvl span{font-weight:800;font-size:13px;color:var(--muted)}
+.grade{font-family:var(--fd);font-weight:800;font-size:15px;padding:4px 11px;border-radius:99px}
+.grade.w{background:var(--redbg);color:var(--terra2)}.grade.m{background:var(--mustard2);color:var(--choc)}.grade.s{background:var(--greenbg);color:var(--green)}.grade.u{background:#E7E1F4;color:#4B3A8A}
+.sc .stat{font-family:var(--fd);font-weight:800;font-size:34px;line-height:1;color:var(--choc)}
+.sc .stat small{display:block;font-family:var(--fb);font-size:14px;font-weight:600;color:var(--muted);margin-top:4px;line-height:1.3}
+.sc ul{list-style:none;display:grid;gap:6px;font-size:14.5px;line-height:1.4}
+.sc li{padding-left:16px;position:relative}
+.sc li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:2px;background:var(--brown)}
+.sc .fix{margin-top:auto;font-size:14.5px;font-weight:600;color:var(--choc);background:var(--paper);border-radius:10px;padding:9px 11px}
+
+/* bars */
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr) 78px;gap:12px;align-items:center;font-size:15px}
+.bar .tk{height:20px;background:rgba(140,74,22,.12);border-radius:6px;overflow:hidden}
+.bar .tk i{display:block;height:100%;width:0;background:var(--terra);border-radius:6px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.bar.y .tk i{background:var(--mustard)}.bar.c .tk i{background:var(--choc)}.bar.g .tk i{background:var(--green)}.bar.b .tk i{background:var(--brown)}
+.bar.me span{font-weight:800;color:var(--terra)}
+.bar em{font-style:normal;font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+.dark .bar .tk{background:rgba(255,255,255,.1)}
+.dark .bar .tk i{background:var(--mustard)}
+.dark .bar.lo .tk i{background:#E08B6C}
+@media (max-width:560px){.bar{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 62px;font-size:14px;gap:8px}}
+
+/* tables */
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px;border:2px solid var(--line);background:var(--card)}
+table.t{width:100%;border-collapse:collapse;font-size:15px}
+table.t th{font-family:var(--fd);font-weight:700;font-size:15.5px;color:var(--choc);text-align:left;padding:11px 12px;background:var(--paper);border-bottom:2px solid var(--choc);white-space:nowrap;position:sticky;top:0;z-index:1}
+table.t td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t td.n,table.t th.n{text-align:right;font-variant-numeric:tabular-nums}
+table.t tr:last-child td{border-bottom:0}
+table.t tr.me td{background:#FFF1C9}
+table.t td b{color:var(--choc)}
+.ok{color:var(--green);font-weight:700}.no{color:var(--terra2);font-weight:700}
+.glance th:first-child,.glance td:first-child{position:sticky;left:0;background:var(--paper);z-index:2;font-weight:700;color:var(--choc);min-width:130px}
+.glance td{min-width:118px;font-size:14.5px;line-height:1.4}
+.glance td .bg{font-family:var(--fd);font-weight:800;font-size:22px;display:block;color:var(--choc);line-height:1.1}
+.glance td.hot{background:#FDF0C8}
+.glance td.bad{background:#FCE6DE}
+
+/* channel tabs */
+.ctabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.ctab{display:flex;align-items:center;gap:8px;font-family:var(--fd);font-weight:700;font-size:16px;padding:9px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--choc)}
+.ctab i{width:12px;height:12px;border-radius:4px}
+.ctab small{font-family:var(--fb);font-weight:700;font-size:12.5px;color:var(--muted)}
+.ctab:hover{border-color:var(--choc)}
+.ctab[aria-selected="true"]{background:var(--choc);color:#fff;border-color:var(--choc)}
+.ctab[aria-selected="true"] small{color:var(--mustard)}
+.dark .ctab{background:rgba(255,255,255,.06);border-color:rgba(242,194,48,.3);color:#F6E3BE}
+.dark .ctab[aria-selected="true"]{background:var(--mustard);color:var(--choc);border-color:var(--mustard)}
+.dark .ctab[aria-selected="true"] small{color:var(--choc)}
+.panel[hidden]{display:none}
+.panel{animation:pin .28s ease-out}
+@keyframes pin{from{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){.panel{animation:none}}
+.chan{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,.9fr);gap:16px;align-items:stretch}
+@media (max-width:1150px){.chan{grid-template-columns:1fr 1fr}.chan .shot{grid-column:1/-1}}
+@media (max-width:700px){.chan{grid-template-columns:1fr}}
+.giant{background:var(--choc);color:#F6E3BE;border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.giant .big{font-family:var(--fd);font-weight:800;font-size:clamp(54px,5vw,84px);line-height:.9;color:var(--mustard);letter-spacing:-.03em}
+.giant h3{color:#fff}
+.giant p{font-size:16px;color:#E9D2A6}
+.giant .mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding-top:10px;border-top:1px dashed rgba(242,194,48,.35)}
+.giant .mini b{display:block;font-family:var(--fd);font-size:22px;color:#fff}
+.giant .mini span{font-size:13px;color:#D9BE93;line-height:1.3;display:block}
+.shot{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.shot button{display:block}
+.shot img{width:100%;height:300px;object-fit:cover;object-position:top}
+.shot p{font-size:14px;color:var(--muted);padding:10px 12px}
+.do{background:var(--greenbg);border-radius:12px;padding:12px 14px;margin-top:10px}
+.do small{display:block;font-weight:800;font-size:12.5px;color:var(--green)}
+.do p{font-size:15.5px;font-weight:600;color:#26400A}
+
+/* run-rate */
+.rr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:16px}
+@media (max-width:1100px){.rr{grid-template-columns:1fr}}
+.stack{display:flex;height:64px;border-radius:14px;overflow:hidden;border:2px solid var(--choc);margin:8px 0 12px}
+.stack div{display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800;font-size:15px;color:#fff;min-width:0;overflow:hidden;white-space:nowrap;transition:flex-grow .9s}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:14px;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.wf{display:grid;gap:8px;margin-top:8px}
+.wfr{display:grid;grid-template-columns:minmax(150px,230px) minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:15px}
+.wfr .tk{position:relative;height:26px}
+.wfr .tk i{position:absolute;top:0;height:100%;border-radius:5px;background:var(--terra)}
+.wfr.tot .tk i{background:var(--choc)}
+.wfr.g .tk i{background:var(--green)}.wfr.y .tk i{background:var(--mustard)}.wfr.b .tk i{background:var(--brown)}
+.wfr em{font-style:normal;font-weight:800;text-align:right}
+.wfr.tot span{font-weight:800}
+@media (max-width:560px){.wfr{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 70px;font-size:14px}}
+.tl{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;position:relative;margin-top:10px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:15px;height:3px;background:var(--choc)}
+.tl div{position:relative;padding:34px 8px 0 0}
+.tl div::before{content:"";position:absolute;left:0;top:7px;width:19px;height:19px;border-radius:50%;background:var(--mustard);border:3px solid var(--choc)}
+.tl b{display:block;font-family:var(--fd);font-weight:800;font-size:18px}
+.tl span{font-size:13.5px;line-height:1.35;color:var(--muted);display:block}
+@media (max-width:1100px){.tl{grid-template-columns:repeat(4,1fr);row-gap:16px}}
+@media (max-width:560px){.tl{grid-template-columns:1fr 1fr}}
+
+/* reviews */
+.stars{display:grid;gap:5px;margin-top:6px}
+.srow{display:grid;grid-template-columns:52px 1fr 44px;gap:8px;align-items:center;font-size:14px;font-weight:600}
+.srow .tk{height:14px;background:rgba(140,74,22,.12);border-radius:4px;overflow:hidden}
+.srow .tk i{display:block;height:100%;background:var(--mustard);width:0;transition:width 1s}
+.srow.lo .tk i{background:var(--terra)}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:800px){.themes{grid-template-columns:1fr}}
+.th{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line)}
+.th:last-child{border:0}
+.th .pc{flex:none;font-family:var(--fd);font-weight:800;font-size:15px;min-width:52px;text-align:center;border-radius:10px;padding:4px 6px;background:var(--greenbg);color:var(--green)}
+.th .pc.r{background:var(--redbg);color:var(--terra2)}
+.th p{font-size:15.5px}
+
+/* matrix */
+.mx{border-collapse:separate;border-spacing:0;width:100%;min-width:980px;font-size:14.5px}
+.mx th{font-family:var(--fd);font-weight:700;color:var(--choc);font-size:15px;padding:10px 8px;background:var(--paper);border-bottom:2px solid var(--choc);position:sticky;top:0;z-index:2;text-align:center}
+.mx th:first-child,.mx td:first-child{text-align:left;position:sticky;left:0;z-index:3;background:var(--paper)}
+.mx td{padding:7px 8px;text-align:center;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;background:var(--card);white-space:nowrap}
+.mx td:first-child{font-weight:700;color:var(--choc);white-space:normal;min-width:190px}
+.mx td:first-child small{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
+.mx tr.grp td{background:var(--choc)!important;color:var(--mustard);font-family:var(--fd);font-weight:700;font-size:15px;text-align:left}
+.mx tr.grp td span{color:#E9D2A6;font-family:var(--fb);font-weight:500;font-size:13px;margin-left:8px}
+.mx td.lo{background:#E3EDCB;color:var(--green);font-weight:800}
+.mx td.hi{background:#F9DACF;color:var(--terra2);font-weight:800}
+.mx td.ex{background:#FCEBB4;font-weight:700}
+.mx td.x{color:#C9B48F}
+.mx td.oos{color:var(--terra2);text-decoration:line-through}
+.mx tr.tot td{background:var(--mustard2);font-family:var(--fd);font-weight:800;font-size:16px;border-top:2px solid var(--choc)}
+
+/* ads + ig */
+.adgrid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+@media (max-width:1250px){.adgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:800px){.adgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:480px){.adgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}}
+.ad{text-decoration:none;background:#4A2412;border:1px solid rgba(242,194,48,.28);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.ad:hover{transform:translateY(-3px)}
+.ad .im{aspect-ratio:4/5;overflow:hidden;background:#2a1206}
+.ad img{width:100%;height:100%;object-fit:cover;object-position:top}
+.ad div.c{padding:7px 9px 9px;font-size:12.5px;line-height:1.3;color:#F2DDB6}
+.ad div.c b{display:block;font-size:11.5px;color:var(--mustard)}
+.ad.hide{display:none}
+.fchips{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 12px}
+.fchip{font-size:14px;font-weight:700;padding:6px 12px;border-radius:99px;border:2px solid rgba(242,194,48,.4);color:#F6E3BE}
+.fchip[aria-pressed="true"]{background:var(--mustard);color:var(--choc);border-color:var(--mustard)}
+.reels{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+@media (max-width:900px){.reels{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:480px){.reels{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
+.reel{position:relative;border-radius:14px;overflow:hidden;background:#000;text-decoration:none;display:block}
+.reel img{aspect-ratio:9/16;width:100%;object-fit:cover;opacity:.9}
+.reel span{position:absolute;inset:auto 0 0 0;padding:26px 8px 8px;background:linear-gradient(transparent,rgba(0,0,0,.88));color:#fff;font-size:12.5px;line-height:1.25;overflow-wrap:anywhere}
+.reel span b{display:block;font-family:var(--fd);font-size:20px;color:var(--mustard)}
+.reel.br span b{color:#FF9F88}
+
+/* quotes, founders */
+.quote{background:var(--card);border:2px solid var(--line);border-left:6px solid var(--terra);border-radius:14px;padding:16px 18px}
+.quote p{font-family:var(--fd);font-weight:700;font-size:clamp(19px,1.5vw,23px);line-height:1.25;color:var(--choc)}
+.quote small{display:block;margin-top:8px;font-size:13.5px;color:var(--muted)}
+.wl{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:800px){.wl{grid-template-columns:1fr}}
+.wl .card h3{display:flex;align-items:center;gap:10px}
+.wl .card h3 i{font-style:normal;font-size:14px;font-family:var(--fb);font-weight:800;border-radius:99px;padding:2px 10px}
+
+/* npd */
+.npd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:1050px){.npd{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.npd{grid-template-columns:1fr}}
+.nc{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;display:grid;grid-template-columns:110px 1fr;gap:14px}
+.nc .vis{width:110px;height:136px;border-radius:12px;background:var(--paper);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.nc .vis img{width:100%;height:100%;object-fit:cover}.nc .vis svg{width:110px;height:136px}
+.nc h4{font-size:18px}
+.nc .pr{font-weight:800;color:var(--terra);font-size:14.5px;margin:3px 0 5px}
+.nc p{font-size:14.5px;color:var(--muted);line-height:1.45}
+.tests{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.tests span{font-size:12px;font-weight:800;border-radius:99px;padding:2px 8px;background:var(--greenbg);color:var(--green)}
+.tests span.m{background:var(--mustard2);color:#7a4a08}
+.nc.live{border-color:var(--terra)}
+
+/* plays */
+.ptabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:1000px){.play{grid-template-columns:1fr}}
+.play .why{font-size:17.5px;line-height:1.55}
+.steps{list-style:none;counter-reset:s;display:grid;gap:8px;margin-top:12px}
+.steps li{counter-increment:s;position:relative;padding:10px 12px 10px 48px;background:rgba(255,255,255,.06);border:1.5px solid rgba(242,194,48,.28);border-radius:12px;font-size:15.5px;line-height:1.45}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:10px;width:24px;height:24px;border-radius:50%;background:var(--mustard);color:var(--choc);font-family:var(--fd);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.maths{background:#2A1206;border:2px solid var(--mustard);border-radius:16px;padding:16px 18px}
+.maths h4{color:var(--mustard)!important;margin-bottom:6px}
+.maths table{width:100%;border-collapse:collapse;font-size:15.5px}
+.maths td{padding:8px 0;border-bottom:1px dashed rgba(242,194,48,.25);color:#F6E3BE}
+.maths td:last-child{text-align:right;font-weight:800;color:var(--mustard);padding-left:16px;white-space:nowrap}
+.maths tr.last td{border:0;color:#fff;font-weight:800;font-size:17px}
+.maths tr.last td:last-child{color:#FFB39F}
+.maths .n{font-size:13.5px;color:#D9BE93;margin-top:8px}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.kv div{background:rgba(255,255,255,.06);border-radius:12px;padding:10px 12px}
+.kv small{display:block;font-weight:800;font-size:12.5px;color:var(--mustard)}
+.kv span{display:block;font-size:14.5px;line-height:1.4;margin-top:2px}
+@media (max-width:640px){.kv{grid-template-columns:1fr}}
+
+/* 90 days */
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.road{grid-template-columns:1fr}}
+.road .card h3 small{display:block;font-family:var(--fb);font-size:14px;font-weight:800;color:var(--terra);margin-bottom:4px}
+.srcs{columns:2;column-gap:30px;font-size:14px;color:var(--muted)}
+.srcs li{margin:0 0 7px 16px;break-inside:avoid}
+@media (max-width:760px){.srcs{columns:1}}
+footer{background:var(--choc);color:#E9D2A6;font-size:14px;padding:20px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+footer img{height:24px;width:auto}
+
+/* dialog */
+dialog.dlg{margin:auto;border:0;border-radius:20px;padding:0;width:min(1100px,95vw);max-height:92vh;background:var(--cream);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog.dlg::backdrop{background:rgba(30,14,5,.7)}
+.dlgh{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;background:var(--choc)}
+.dlgh h3{color:#fff;font-size:22px}
+.dlgh button{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:22px;line-height:1;flex:none}
+.dlgb{padding:18px 20px 22px}
+.pimgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:640px){.pimgs{grid-template-columns:1fr}}
+.pimgs figure{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.pimgs figcaption{font-size:14px;padding:9px 11px;color:var(--muted)}
+.pnote{font-size:14.5px;color:var(--muted);margin-top:12px}
+.giant .est2{display:flex;align-items:baseline;gap:8px;margin-top:6px}.giant .est2 b{font-family:var(--fd);font-size:30px;color:#fff}.giant .est2 span{font-size:14px;color:#D9BE93}
+.grid>*,.rr>*,.chan>*,.play>*,.finds>*,.wl>*,.sh>*{min-width:0}
+@media (max-width:1000px){#revgrid,#adtop{grid-template-columns:1fr!important}}
+
+/* ---------- v3 additions ---------- */
+.score.s4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1250px){.score.s4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.score.s4{grid-template-columns:1fr}}
+.issues{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:16px}
+@media (max-width:1200px){.issues{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.issues{grid-template-columns:1fr}}
+.iss{background:var(--card);border:2px solid var(--line);border-top:6px solid var(--terra);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.iss b.k{font-family:var(--fd);font-size:30px;font-weight:800;line-height:1;color:var(--terra)}
+.iss h4{font-size:18px}
+.iss p{font-size:15px;color:var(--muted)}
+.iss .btn{margin-top:auto;align-self:flex-start}
+.callout{margin-top:16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;background:var(--choc);color:#F6E3BE;border-radius:20px;padding:20px 24px}
+.callout .st{display:flex;gap:14px}
+.callout .st div{background:rgba(255,255,255,.07);border-radius:14px;padding:10px 14px;text-align:center}
+.callout .st b{display:block;font-family:var(--fd);font-size:34px;color:var(--mustard);line-height:1}
+.callout .st span{font-size:13px;font-weight:600}
+.callout h3{color:#fff;margin-bottom:6px}
+.callout p{font-size:15.5px}
+.callout p b{color:var(--mustard)}
+@media (max-width:1000px){.callout{grid-template-columns:1fr}}
+.adstats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:16px}
+@media (max-width:1100px){.adstats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.adstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.adstats div{background:#4A2412;border:1px solid rgba(242,194,48,.28);border-radius:14px;padding:12px 14px}
+.adstats b{display:block;font-family:var(--fd);font-size:32px;font-weight:800;color:var(--mustard);line-height:1}
+.adstats span{font-size:13.5px;color:#F2DDB6;line-height:1.3;display:block;margin-top:4px}
+.adbox{max-height:760px;overflow:auto;border-radius:14px;padding:4px 6px 4px 0;scrollbar-color:var(--mustard) transparent}
+.adgrid.s10{grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}
+@media (max-width:1400px){.adgrid.s10{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media (max-width:1000px){.adgrid.s10{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:640px){.adgrid.s10{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
+.adgrid.s10 .ad div.c{font-size:11.5px;padding:5px 7px 7px}
+.adgrid.s10 .ad div.c b{font-size:10.5px}
+.ad .im{position:relative}
+.ad .pp{position:absolute;top:5px;left:5px;background:var(--mustard);color:var(--choc);font-size:10px;font-weight:800;border-radius:99px;padding:1px 6px}
+.ad .no{position:absolute;bottom:5px;right:5px;background:rgba(0,0,0,.6);color:#fff;font-size:10px;font-weight:700;border-radius:6px;padding:0 5px}
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+@media (max-width:420px){.chgrid{grid-template-columns:1fr}}
+.ch{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ch .hd{display:flex;align-items:center;gap:10px;padding:14px 18px;color:#fff}
+.ch .hd h3{color:inherit;font-size:24px}
+.ch .hd .btn{margin-left:auto;font-size:13px;padding:6px 12px;background:rgba(255,255,255,.16);color:inherit;border-color:rgba(255,255,255,.5)}
+.ch .role{padding:12px 18px 0;font-size:15px;font-weight:600;color:var(--choc)}
+.ch .model{padding:4px 18px 0;font-size:13.5px;color:var(--muted)}
+.ch .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px 18px}
+.ch .nums div{background:var(--paper);border-radius:10px;padding:8px 10px}
+.ch .nums b{display:block;font-family:var(--fd);font-size:21px;font-weight:800;line-height:1.05;color:var(--choc)}
+.ch .nums b.bad{color:var(--terra)}
+.ch .nums span{font-size:12px;font-weight:600;color:var(--muted);line-height:1.25;display:block}
+.ch .gb{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 18px}
+.ch .gb h4{font-size:14px;margin-bottom:4px}
+.ch .gb .g h4{color:var(--green)}.ch .gb .n h4{color:var(--terra2)}
+.ch .gb ul{list-style:none;display:grid;gap:5px;font-size:14px;line-height:1.38}
+.ch .gb li{padding-left:14px;position:relative}
+.ch .gb li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:50%}
+.ch .gb .g li::before{background:var(--green)}.ch .gb .n li::before{background:var(--terra)}
+@media (max-width:480px){.ch .gb{grid-template-columns:1fr}}
+.ch .do{margin:12px 18px 18px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin-top:12px}
+.flow div{flex:1 1 120px;border-radius:12px;padding:10px 12px;background:var(--paper);border:2px dashed var(--line);position:relative}
+.flow div.see{background:var(--greenbg);border:2px solid var(--green)}
+.flow b{display:block;font-family:var(--fd);font-size:17px}
+.flow span{font-size:13px;color:var(--muted);line-height:1.3;display:block}
+.flow small{display:block;font-weight:800;font-size:11.5px;margin-top:6px;color:var(--muted)}
+.flow div.see small{color:var(--green)}
+.models{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:1000px){.models{grid-template-columns:1fr}}
+.mdl{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px 18px}
+.mdl h3{margin-bottom:8px}
+.mdl dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:14.5px}
+.mdl dt{font-weight:800;color:var(--muted)}
+.mdl .who{margin-top:10px;font-size:14.5px;background:var(--paper);border-radius:10px;padding:8px 10px}
+.mkt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:16px}
+@media (max-width:900px){.mkt{grid-template-columns:1fr}}
+.mkt div{background:var(--choc);color:#F6E3BE;border-radius:16px;padding:14px 18px}
+.mkt b{display:block;font-family:var(--fd);font-size:34px;color:var(--mustard);line-height:1.05}
+.mkt span{font-size:14.5px;display:block}
+.mkt small{display:block;font-size:12px;opacity:.75;margin-top:6px}
+.lanes{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 20px 10px}
+.lane{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
+.lane:last-of-type{border-bottom:0}
+.lane>b{font-family:var(--fd);font-size:17px;line-height:1.15}
+.lane>b small{display:block;font-family:var(--fb);font-size:12.5px;font-weight:600;color:var(--muted)}
+.track{position:relative;height:64px;background:linear-gradient(90deg,rgba(63,98,18,.08),rgba(187,61,37,.10));border-radius:10px}
+.dot{position:absolute;top:50%;transform:translate(-50%,-50%);background:var(--brown);color:#fff;font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.dot.up{top:26%}.dot.dn{top:74%}
+.dot.us{background:var(--terra);font-size:12.5px;box-shadow:0 0 0 3px var(--mustard)}
+.dot.inc{background:var(--choc)}.dot.ris{background:var(--green)}
+.axis{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;font-size:12.5px;color:var(--muted);font-weight:700;padding-top:6px}
+.axis div{display:flex;justify-content:space-between}
+.chipsrow{display:flex;flex-wrap:wrap;gap:6px}
+.chipsrow span{font-size:13px;font-weight:700;background:var(--paper);border:1.5px solid var(--line);border-radius:99px;padding:3px 10px}
+@media (max-width:760px){.lane,.axis{grid-template-columns:1fr}.axis>span{display:none}.track{height:96px}.dot{font-size:10.5px;padding:2px 6px}.dot.up{top:18%}.dot.dn{top:82%}}
+.jd{display:inline-block;font-size:12px;font-weight:800;background:var(--mustard);color:var(--choc);border-radius:99px;padding:2px 9px;margin:0 4px 4px 0}
+.evid{list-style:none;display:grid;gap:8px;font-size:15px}
+.evid li{background:rgba(255,255,255,.06);border-radius:10px;padding:8px 12px;color:#F2DDB6}
+.evid li b{color:var(--mustard)}
+.qline{font-size:16px;font-style:italic;border-left:5px solid var(--terra);padding:6px 0 6px 14px;margin-top:12px;color:var(--choc)}
+.qline small{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:4px}
+.npd.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1250px){.npd.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.npd.n4{grid-template-columns:1fr}}
+.opsg{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+@media (max-width:1000px){.opsg{grid-template-columns:1fr}}
+.store .pcard .im{aspect-ratio:4/3}
+#adtop{margin-bottom:16px}
+@media (max-width:1100px){#adtop{grid-template-columns:1fr!important}}
+.callout .btn.o{color:var(--mustard);border-color:var(--mustard);background:transparent}
+.callout .btn.o:hover{background:var(--mustard);color:var(--choc)}
+.flow div{flex:1 1 92px}
+.track{height:84px}.dot.up{top:20%}.dot.dn{top:80%}
+.chgrid{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+@media (min-width:1300px){.chgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1300px){.chgrid .ch .gb{grid-template-columns:1fr}}
+@media (min-width:1300px){.ch .hd h3{font-size:21px}.ch .hd .btn{padding:5px 10px;font-size:12.5px}}
+@media (max-width:760px){.track{height:auto;display:flex;flex-wrap:wrap;gap:6px;padding:8px}.dot{position:static;transform:none!important;left:auto!important;right:auto!important;font-size:12px}.axis{display:none}}
+
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a href="#top" aria-label="Barosi growth plan, back to top"><img class="logo" src="assets/img/logo-cream.png" alt="Barosi"></a>
+  <div class="views" role="tablist" aria-label="Choose a view">
+   <button role="tab" id="vt-d2c" aria-controls="v-d2c" aria-selected="true" data-view="d2c">1 · D2C storefront</button>
+   <button role="tab" id="vt-cat" aria-controls="v-cat" aria-selected="false" data-view="cat">2 · Category &amp; channels</button>
+  </div>
+  <nav class="secnav" id="secnav" aria-label="Sections in this view"></nav>
+  <a class="cta" href="#plan90">My 90 days</a>
+ </div>
+ <i class="prog" id="prog"></i>
+</header>
+<div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+
+<main>
+<section class="hero" id="top">
+ <div class="wrap hgrid">
+  <div>
+   <span class="kick"><i></i>Outside-in growth and key-accounts audit · 25 to 28 Nov 2026</span>
+   <h1>Barosi built <mark>₹180 Cr</mark> on rented shelves. <span>Here is how to earn more from every one of them.</span></h1>
+   <p class="lede">I checked Barosi on <b>8 storefronts</b>, coded <b>all 122 live Meta ads</b>, read the founders' own posts and interviews, and kept every number to what is public. <b>No revenue is estimated anywhere on this page.</b></p>
+   <div class="choose">
+    <button class="choice" data-goview="d2c"><span class="n">VIEW 1</span><b>The D2C storefront</b>
+     <ul><li>The store against app prices, with screenshots</li><li>Acquisition, conversion, retention, order value</li><li>All 122 Meta ads, coded</li></ul><em>Open the storefront view</em></button>
+    <button class="choice alt" data-goview="cat"><span class="n">VIEW 2</span><b>Category &amp; channels</b>
+     <ul><li>What each channel is good at, and not</li><li>Availability, fill rate, 1P vs SOR, working capital, ads</li><li>Competitor map, market size, KAM plays</li></ul><em>Open the channels view</em></button>
+   </div>
+  </div>
+  <div class="collage" aria-hidden="true">
+   <div class="ph p2"><img src="assets/img/p-desi5l.jpg" alt=""></div>
+   <div class="ph p1"><img src="assets/img/p-desi1l.jpg" alt=""></div>
+   <div class="ph p4"><img src="assets/img/p-giftbox.jpg" alt=""></div>
+   <div class="ph p3"><img src="assets/img/p-familypack.jpg" alt=""></div>
+   <div class="postcard"><div class="stampmk"><small>GURUGRAM</small><b>28 NOV</b><small>2026</small></div><p>Dear Barosi team, your ghee is on 98% of Blinkit's shelves. Here is what I found on the others.<br>Preetam</p></div>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="kpis">
+   <div class="kpi"><b>₹180 Cr</b><span>annual run rate, ₹15 Cr a month (founder, Nov 2026)</span></div>
+   <div class="kpi"><b>98%</b><span>of Blinkit's 2,751 dark stores; 94.7% on-shelf (founder)</span></div>
+   <div class="kpi"><b>34%</b><span>of sales from Amazon Now and Flipkart Minutes (founder)</span></div>
+   <div class="kpi"><b class="t">13 of 15</b><span>Barosi listings sold out on Instamart when I checked</span></div>
+   <div class="kpi"><b class="t">122</b><span>live Meta ads; 0 mention Blinkit, Zepto, Instamart, Amazon or Flipkart</span></div>
+   <div class="kpi"><b class="t">₹1,028</b><span>between the lowest and highest app price for one 5 L dolchi</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- ================= VIEW 1 ================= -->
+<div class="view" id="v-d2c" role="tabpanel" aria-labelledby="vt-d2c">
+ <div class="vbanner"><div class="wrap"><span class="num">1</span><div><h2>The D2C storefront</h2><p>shop.barosi.in, where Barosi controls the price, the page and the story.</p></div><a class="sw" href="#" data-goview="cat">Switch to Category &amp; channels</a></div></div>
+
+ <section class="sec" id="d-find" data-nav="Summary">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">The short version</span><h2>Three findings. <em>Three moves.</em></h2></div><p class="lede">The website is the one shelf Barosi fully controls. Today it is <b>priced above the apps, split across duplicate pages</b>, and fed by ads that never mention where most buyers check out.</p></div>
+   <div class="finds">
+    <article class="find"><span class="no">01 · PRICE</span><span class="big">+₹76</span><span class="what">more for A2 500 ml on the site (₹875) than on Blinkit or Zepto (₹799)</span><h3>The brand's own store is its most expensive shelf</h3><p>The 5 L dolchi is ₹7,999 here and <b>₹7,247 on Blinkit</b>. Honey is ₹130 above Amazon.</p><div class="move"><small>MOVE</small><p>Never above the lowest public price on single jars. Win on big packs, gifts and refills instead.</p></div></article>
+    <article class="find"><span class="no">02 · HOUSEKEEPING</span><span class="big">29</span><span class="what">product pages for about 8 products, with duplicates and two prices for one jar</span><h3>One buffalo jar, two prices; one code, two values</h3><p>1 L buffalo ghee shows <b>₹1,279 on one page and ₹1,372 on another</b>. PURE10 is "10%" in the banner and "5%" on the product.</p><div class="move"><small>MOVE</small><p>8 product pages with size variants, one price per pack, one discount value everywhere.</p></div></article>
+    <article class="find"><span class="no">03 · ADS</span><span class="big">0 of 122</span><span class="what">live Meta ads mention any app, though apps sell most of Barosi's jars</span><h3>Every ad sends people to the site, and some to a sold-out page</h3><p><b>14 ads</b> link to Cow Ghee 1 L, whose 1 L pack is sold out. Paid social brings <b>0.58% of site visits</b> (Similarweb).</p><div class="move"><small>MOVE</small><p>Two exits per ad (site for big packs, apps for singles), judged on total sales with a city holdout.</p></div></article>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec paper" id="d-store" data-nav="The store">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">The storefront, product by product</span><h2>What a shopper pays on shop.barosi.in, <em>next to the apps.</em></h2></div><p class="lede">Each card: the <b>site price</b> against the <b>lowest app price</b> for the same pack, checked 25 Nov 2026 and re-checked 28 Nov. <button class="lk" data-proof="price">See the price screenshots</button></p></div>
+   <div class="store" id="storegrid"></div>
+   <div class="issues">
+    <div class="iss"><b class="k">2 tiles</b><h4>Same product, side by side</h4><p>A site search for "desi cow ghee" returns 25 results, with two identical ₹875 Barosi Desi Cow Ghee tiles next to each other.</p><button class="btn o" data-proof="dup">Show proof</button></div>
+    <div class="iss"><b class="k">₹93</b><h4>Two prices for one buffalo jar</h4><p>A2 Buffalo Ghee 1 L is ₹1,279 on one product page and ₹1,372 on two others.</p><button class="btn o" data-proof="buff">Show proof</button></div>
+    <div class="iss"><b class="k">10% or 5%</b><h4>PURE10 says two things</h4><p>The banner promises 10% off with PURE10. The box on the product page says "extra 5% OFF".</p><button class="btn o" data-proof="pure10">Show proof</button></div>
+    <div class="iss"><b class="k">Sold out</b><h4>The advertised page cannot sell</h4><p>Cow Ghee 1 L: the 1 L pack is sold out, yet the page title still reads ₹1,033 and 14 live ads point here.</p><button class="btn o" data-proof="cow">Show proof</button></div>
+   </div>
+   <div class="callout">
+    <div class="st"><div><b>2.9★</b><span>2.5 L dolchi<br>8 of 15 are 1-star</span></div><div><b>3.7★</b><span>5 L dolchi<br>3 of 10 are 1-star</span></div></div>
+    <div><h3>Low ratings, on the one site Barosi controls</h3><p>I have not used website ratings anywhere else here, because a brand can curate its own reviews. That is exactly why this matters: <b>on its own store Barosi owns the narrative, and its two dolchi pages still show low scores</b>, while <b>21 live ads</b> send buyers to them. The latest 1-star on the 5 L page: an order not delivered after 40 days, with no refund reply. Fix delivery and the pages before buying more traffic.</p></div>
+    <button class="btn o" data-proof="dolchi">Show proof</button>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec" id="d-score" data-nav="Scorecard">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">The growth engine, stage by stage</span><h2>The D2C scorecard: <em>where the funnel leaks.</em></h2></div><p class="lede">Four stages: getting visitors, turning them into buyers, bringing them back, and how much each order is worth. Grades are mine; every number is public. <a class="lk" href="assets/reports/similarweb-shop-barosi-aug-oct-2026.pdf" download>Download the Similarweb report</a></p></div>
+   <div class="score s4" id="scoregrid"></div>
+   <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h3>Where the 19,088 monthly visits come from</h3><div class="bars" data-anim id="swbars" style="margin-top:12px"></div><p class="src" style="margin-top:10px">Similarweb, shop.barosi.in, Aug to Oct 2026.</p></div>
+    <div class="card"><h3>What "order value" means here</h3><p style="font-size:16px;margin-top:8px">It is the money in each checkout. On the apps, Barosi's average order is <b>about ₹1,100</b>, and <b>₹200 to 300 higher on quick commerce</b> (founder, Inc42). The site cannot win a single jar against 10-minute delivery, so it should win the orders apps do badly:</p><ul class="ul" style="margin-top:10px"><li><b>Big packs</b>: 2.5 L and 5 L dolchis, 3 × 1 L family packs.</li><li><b>Gifts</b>: the 1 L gift dolchi is ₹1,899 here, ₹2,400 on Amazon.</li><li><b>Refills</b>: a repeat order Barosi keeps without a platform margin.</li><li><b>A higher free-delivery bar</b> (₹999, not ₹500), so single jars ride with bigger baskets.</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec dark" id="d-ads" data-nav="Meta ads">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">Acquisition: paid social</span><h2>All 122 live Meta ads, <em>coded one by one.</em></h2></div><p class="lede">Meta Ad Library, India, 28 Nov 2026: <b>70 on the Barosi page, 52 on BarosiFarms</b> (104 when I first counted on 25 Nov). Each is coded by message, angle and landing page. <a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=barosi&search_type=keyword_unordered" target="_blank" rel="noopener">Open the Ad Library</a></p></div>
+   <div class="adstats">
+    <div><b>122</b><span>live ads across two pages</span></div>
+    <div><b>99</b><span>started in November 2026</span></div>
+    <div><b>60 / 62</b><span>videos / static images</span></div>
+    <div><b>~30</b><span>distinct messages</span></div>
+    <div><b>0</b><span>mention Blinkit, Zepto, Instamart, Amazon or Flipkart</span></div>
+    <div><b>9</b><span>Diwali ads that started after Diwali (8 Nov)</span></div>
+   </div>
+   <div class="grid g3" id="adtop">
+    <div class="card"><h3>What the ads say</h3><div class="bars" data-anim id="anglebars" style="margin-top:12px"></div></div>
+    <div class="card"><h3>Where the ads send people</h3><div class="bars" data-anim id="destbars" style="margin-top:12px"></div></div>
+    <div class="card"><h3>What works, what leaks</h3><ul class="ul gd" style="margin-top:8px"><li><b>Unmistakably Barosi</b> in every frame: brown, yellow label, steel dolchi.</li><li><b>30 ads put a person on camera</b>, mostly the founder and team at the farm.</li><li><b>"Know the difference"</b> comparison is the most-run message.</li></ul><ul class="ul" style="margin-top:10px"><li><b>6 price claims differ from the site</b>: ₹1,033 cow ghee (site ₹1,090, sold out), 2.5 L "₹3,699" (site ₹4,160), mustard ₹249 (site ₹299).</li><li><b>Only 3 ads use customer reviews</b>; about 9 use creator-style faces.</li><li><b>11 ads sell the Gurugram milk trial</b> at ₹199.</li></ul></div>
+   </div>
+   <div class="fchips" id="adchips" role="group" aria-label="Filter ads"></div>
+   <div class="adbox"><div class="adgrid s10" id="adgrid"></div></div>
+   <p class="src" style="margin-top:10px">Tap any ad to open it in the Ad Library. Yellow tag: a person on camera. Labels code each ad's copy, so a video's first frame can show something else. Numbers follow the Ad Library order on 28 Nov 2026.</p>
+   <h3 style="margin:26px 0 10px;color:#fff">Meanwhile, on Instagram, creators outperform the brand feed</h3>
+   <div class="reels" id="reels"></div>
+   <p class="src" style="margin-top:8px">@barosifarms, 73.5K followers. Likes as shown on each post, 25 Nov 2026. <button class="lk" data-proof="ig">See the profile</button></p>
+  </div>
+ </section>
+
+ <section class="sec dark" id="d-plays" data-nav="D2C plays" style="border-top:3px solid var(--mustard)">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">What I would do</span><h2>Four D2C plays, <em>built on what is visible today.</em></h2></div><p class="lede">Each play: why, the first 30 days, the evidence, and the number I would watch. Targets get set on day one with Barosi's own data.</p></div>
+   <div class="ptabs" data-tabs id="d2cplaytabs"></div>
+   <div id="d2cplays"></div>
+  </div>
+ </section>
+</div>
+
+<!-- ================= VIEW 2 ================= -->
+<div class="view" id="v-cat" role="tabpanel" aria-labelledby="vt-cat" hidden>
+ <div class="vbanner"><div class="wrap"><span class="num">2</span><div><h2>Category &amp; channels</h2><p>Built around the KAM Quick Commerce brief: availability, fill rate, pricing, visibility, ads and growth.</p></div><a class="sw" href="#" data-goview="d2c">Switch to the D2C storefront</a></div></div>
+
+ <section class="sec" id="c-find" data-nav="Summary">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">The short version</span><h2>Three findings. <em>Three key-account moves.</em></h2></div><p class="lede">Blinkit runs well. <b>Growth since FY26 came from Amazon Now and Flipkart Minutes</b>, per the founder. The leaks are on the shelves treated as secondary.</p></div>
+   <div class="finds">
+    <article class="find"><span class="no">01 · AVAILABILITY</span><span class="big">2 of 15</span><span class="what">Barosi listings buyable on Instamart, in Gurugram and in Bengaluru</span><h3>Instamart's A2 range is effectively off</h3><p>Only cultured ghee could be bought. On Blinkit, <b>31 of 32 checks</b> across three cities were in stock.</p><div class="move"><small>MOVE</small><p>Decide Instamart on purpose: fix terms and supply, or delist cleanly. Sold-out tiles hurt search rank.</p></div></article>
+    <article class="find"><span class="no">02 · VISIBILITY</span><span class="big">3 apps</span><span class="what">where rivals buy ads on the search "barosi": Blinkit, Amazon and Flipkart</span><h3>Rivals pay to appear on Barosi's own name</h3><p>Anveshan, Daichi and Natureland on Blinkit; <b>Rosier first on Flipkart</b>, where Barosi lists only 2 products.</p><div class="move"><small>MOVE</small><p>Brand-term defence on every app, then category terms where Barosi is the value pick.</p></div></article>
+    <article class="find"><span class="no">03 · PRICE</span><span class="big">₹1,028</span><span class="what">between ₹7,247 (Blinkit) and ₹8,275 (Amazon) for one 5 L dolchi</span><h3>Every app sees a different Barosi</h3><p>A2 1 L: ₹1,604 on Blinkit, Zepto and Amazon; <b>₹1,958 on BigBasket</b>; ₹1,736 on Blinkit in Mumbai.</p><div class="move"><small>MOVE</small><p>One price band per pack, with channel-only packs where a different price is the point.</p></div></article>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec paper" id="c-chan" data-nav="Channels">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">Channel by channel</span><h2>What each shelf is good at, <em>and what it is not.</em></h2></div><p class="lede">The role of each channel is the founder's own words. Listings, stock and prices are what I saw on 25 Nov 2026. I have <b>not estimated any channel's revenue</b>: the founders have not published one.</p></div>
+   <div class="chgrid" id="chgrid"></div>
+  </div>
+ </section>
+
+ <section class="sec" id="c-ops" data-nav="Availability">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">Supply and availability</span><h2>From purchase order to shelf: <em>what I can see, and what I cannot.</em></h2></div><p class="lede">From outside I can audit <b>on-shelf availability</b>. Fill rate, days on hand and short or rejected supply need the internal sheet; these are the first numbers I would ask for.</p></div>
+   <div class="grid opsg" id="opsgrid">
+    <div class="card k"><h3>My on-shelf check, 25 Nov 2026</h3><div class="bars" data-anim id="osabars" style="margin-top:12px"></div><p class="src" style="margin-top:10px">Blinkit at Gurugram, Bengaluru and Mumbai addresses; Zepto and Instamart at Gurugram (Instamart also Bengaluru), around 10 pm IST; BigBasket and Flipkart at default location. Founder figure: 94.7% Blinkit OSA, 31 Oct to 3 Nov 2026.</p><h3 style="margin-top:18px">What I would ask for in week 1</h3><ul class="ul" style="margin-top:8px"><li><b>Fill rate by account</b>, last three months, with the reason for each short or rejected supply.</li><li><b>DOH by SKU and city</b>, to spot stock-outs coming and cash stuck in slow stores.</li><li><b>Missed inward slots by carrier</b> and lane.</li><li><b>OSA by dark-store cluster</b> from each platform's brand portal.</li></ul></div>
+    <div class="card"><h3>The chain a KAM runs every week</h3>
+     <div class="flow">
+      <div><b>PO</b><span>platform raises the order</span><small>INTERNAL</small></div>
+      <div><b>Dispatch</b><span>by SKU, by warehouse</span><small>INTERNAL</small></div>
+      <div><b>Inward</b><span>appointment slot at the platform warehouse</span><small>INTERNAL</small></div>
+      <div><b>Fill rate</b><span>delivered vs ordered; shorts and rejections</span><small>INTERNAL</small></div>
+      <div><b>DOH</b><span>days on hand by SKU and city</span><small>INTERNAL</small></div>
+      <div class="see"><b>OSA</b><span>can a shopper buy it right now?</span><small>VISIBLE FROM OUTSIDE</small></div>
+     </div>
+     <p class="qline">"Quick commerce demands appointment based deliveries at fixed date and fixed slot. Large carriers charge us 30-35% of total cost for these appointment based deliveries and still miss slots."<small>Durlabh Rawat, LinkedIn, Oct 2026. He says small local transporters in NCR and Bangalore hit slots and own breakage; Barosi is looking for a pan-India partner.</small></p>
+     <p style="font-size:15.5px;margin-top:12px"><b>Why it matters:</b> a missed inward slot shows up as a short supply, a lower fill rate, then smaller future POs and lost rank. Logistics is a fill-rate problem before it is a cost problem.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec paper" id="c-money" data-nav="Models &amp; cash">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">Commercial models, working capital, costs, ads</span><h2>How each shelf gets paid, <em>and where the cash sits.</em></h2></div><p class="lede">Kept light on purpose: the contracts are internal. This is how I would read each account on day one.</p></div>
+   <div class="models">
+    <div class="mdl"><h3>Outright purchase (1P)</h3><dl><dt>Stock</dt><dd>Platform buys it on a PO at a negotiated trade price</dd><dt>Price</dt><dd>Platform sets the shelf price within MRP</dd><dt>Cash</dt><dd>Paid on agreed credit days; brand risk is fill rate and deductions</dd></dl><p class="who"><b>Seen at:</b> Blinkit (inventory-led since 2025, reported), Zepto (inventory-led, reported).</p></div>
+    <div class="mdl"><h3>Sale or return (SOR)</h3><dl><dt>Stock</dt><dd>Brand's until it sells; unsold or near-expiry stock comes back</dd><dt>Price</dt><dd>Agreed with the platform</dd><dt>Cash</dt><dd>Paid on sell-through, so more working capital is locked in stock</dd></dl><p class="who"><b>Ask in week 1:</b> which accounts or SKUs run on SOR terms, and the return and expiry rules.</p></div>
+    <div class="mdl"><h3>Marketplace</h3><dl><dt>Stock</dt><dd>Brand's, in its own or the platform's warehouse</dd><dt>Price</dt><dd>Brand sets it; platform takes commission and fees</dd><dt>Cash</dt><dd>Settled after delivery, less fees and returns</dd></dl><p class="who"><b>Seen at:</b> Amazon and Flipkart marketplaces; Instamart, whose move to inventory-led is proposed (Outlook Business, Jul 2026).</p></div>
+   </div>
+   <div class="grid g3" style="margin-top:16px">
+    <div class="card k"><h3>Working capital</h3><p class="qline" style="margin-top:8px">"When you are bootstrapped, every rupee of working capital matters."<small>Durlabh Rawat, LinkedIn, mid-2026. Barosi started on a ₹10 lakh Mudra loan and has used Bank of India working capital since 2022.</small></p><ul class="ul" style="margin-top:12px"><li><b>DOH by SKU and city</b>: stock sitting in a slow dark store is cash.</li><li><b>Payment terms and DN recovery</b>: every unreconciled debit note is margin lost.</li><li><b>Monthly provision sheet</b>, so finance sees deductions before they land.</li></ul></div>
+    <div class="card"><h3>Costs the founder has named</h3><ul class="ul" style="margin-top:10px"><li><b>Blinkit keeps at least 25%</b> from newer brands; legacy brands give "single digits" (Inc42, Nov 2026).</li><li><b>30 to 35% of cost</b> for appointment deliveries through large carriers (LinkedIn, Oct 2026).</li><li><b>Festive discounts</b>: Barosi calls 7 to 8% from the brand plus 5 to 6% from the platform reasonable, and stopped supplying platforms that discounted deeper (Inc42).</li><li><b>Profit after tax 2 to 3%</b>, aiming for 8 to 9% (Inc42).</li></ul></div>
+    <div class="card"><h3>Platform ads: what I saw, how I would run them</h3><ul class="ul" style="margin-top:10px"><li><b>Barosi buys ads on its own name</b> on Blinkit; Anveshan, Daichi and Natureland appear right below.</li><li><b>Rosier is the first result</b> for "barosi ghee" on Flipkart; five rivals sponsor it on Amazon.</li></ul><p style="font-size:15px;margin-top:10px">I cannot see spend or returns from outside. I would run each account on <span class="jd">ACOS</span><span class="jd">TCOS</span><span class="jd">ROI</span> and the funnel <span class="jd">Impressions</span><span class="jd">Add to cart</span><span class="jd">Conversion</span>, by SKU, with brand terms defended first.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec" id="c-rivals" data-nav="Competition">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">Competitor landscape and market size</span><h2>Incumbents, new-age brands, <em>and the ones rising fast.</em></h2></div><p class="lede">Each brand sits at its price per litre for its hero ghee, from Amazon or Blinkit listings on 25 Nov 2026. <b>Barosi's A2 sits under Rosier and Anveshan; its cow ghee sits just above the mass brands.</b> <button class="lk" data-proof="search">See rivals on Barosi's searches</button></p></div>
+   <div class="mkt">
+    <div><b>₹3.77 lakh Cr</b><span>India ghee market, 2025</span><small>IMARC Group; 7.7% a year to ₹7.53 lakh Cr by 2034</small></div>
+    <div><b>~25%</b><span>organised share of ghee, buttermilk and lassi combined</span><small>1Lattice, via Business Today, Jul 2026</small></div>
+    <div><b>US$63 Bn</b><span>global ghee market today, US$116 Bn by 2034</span><small>As cited by Durlabh Rawat, LinkedIn, mid-2026</small></div>
+   </div>
+   <div class="lanes" id="lanes"></div>
+   <div class="grid g3" style="margin-top:16px">
+    <div class="card"><h3>Incumbents</h3><p style="font-size:15px;margin-top:6px">Dairy co-operatives and FMCG with national distribution and offline shelves: <b>Amul, Mother Dairy, Patanjali, Gowardhan, Nandini, Aashirvaad</b>. Now <b>Dabur</b> sells an A2 ghee, and Amazon has its own label, <b>Vedaka</b>.</p></div>
+    <div class="card"><h3>New-age, funded</h3><p style="font-size:15px;margin-top:6px"><b>Anveshan</b>: ₹150 Cr Series B, Jun 2026, at a ₹280 to 300 Cr run rate. <b>Rosier</b>: funded by Aman Gupta's SailThru. <b>Two Brothers, Akshayakalpa, Kapiva, Country Delight</b> fight on A2, organic or "danedar" claims.</p></div>
+    <div class="card"><h3>Rising</h3><div class="chipsrow" style="margin-top:8px"><span>Anmasa</span><span>Sid's Farm</span><span>Doodhvale Farms</span><span>Zoff</span><span>KisaanSay</span><span>Indic Wisdom</span><span>Gramiyaa</span><span>Khetika</span></div><p class="src" style="margin-top:10px">Inc42 counts about ₹335 Cr raised by premium staples brands in 2026 (Oct 2026). Khetika reported ₹247 Cr revenue in FY25.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec paper" id="c-matrix" data-nav="Assortment">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">SKU portfolio: breadth, depth, price</span><h2>The full assortment <em>on seven shelves.</em></h2></div><p class="lede"><b>Breadth</b>: 4 ghees, 2 oils, honey and pickles, plus milk in Gurugram. <b>Depth</b>: 11 packs of A2 ghee alone. About 90% of revenue is ghee (founder).</p></div>
+   <div class="tw" style="max-height:560px;overflow:auto"><table class="mx" id="mx"></table></div>
+   <div class="legend" style="margin-top:10px"><span><i style="background:#E3EDCB"></i>lowest price for that pack</span><span><i style="background:#F9DACF"></i>highest</span><span><i style="background:#FCEBB4"></i>sold on one shelf only</span><span><i style="background:#C9B48F"></i>· not listed</span><span>Struck through: sold out</span></div>
+  </div>
+ </section>
+
+ <section class="sec" id="c-founders" data-nav="Founders">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">In the founders' words</span><h2>Bootstrapped from ₹15 lakh. <em>What they have won, and what is hard.</em></h2></div><p class="lede"><b>Durlabh Rawat</b> and <b>Syed Shamoail Haque</b>. Quotes from Inc42, StartupPedia and Durlabh's LinkedIn.</p></div>
+   <div class="grid g4">
+    <div class="quote"><p>"100 Cr ARR mark crossed, with 70% growth in Q1 yoy."</p><small>Durlabh Rawat, LinkedIn, mid-2026</small></div>
+    <div class="quote"><p>"Blinkit takes at least 25%, but legacy brands like Amul or ITC won't give them more than single digits."</p><small>Durlabh Rawat, Inc42, Nov 2026</small></div>
+    <div class="quote"><p>"BigBasket does very good numbers for us."</p><small>Durlabh Rawat, Inc42, Nov 2026</small></div>
+    <div class="quote"><p>"Once the customer comes to us, they don't go back."</p><small>Durlabh Rawat, StartupPedia, Oct 2026</small></div>
+   </div>
+   <div class="wl" style="margin-top:16px">
+    <div class="card k"><h3><i style="background:var(--greenbg);color:var(--green)">WINS</i>What Barosi has pulled off</h3><ul class="ul gd" style="margin-top:8px">
+     <li><b>₹180 Cr run rate with no outside funding</b>; FY24 ₹11 Cr, FY25 ₹32.5 Cr, FY26 ₹56 Cr.</li>
+     <li><b>98% of Blinkit's dark stores</b> at 94.7% average on-shelf.</li>
+     <li><b>Amazon Now and Flipkart Minutes became the #2 and #3 channels</b>, 34% together.</li>
+     <li><b>Tier II is ~40% of sales</b>; 28% of quick-commerce buyers reorder in month one.</li></ul></div>
+    <div class="card"><h3><i style="background:var(--redbg);color:var(--terra2)">HARD</i>What they say is hard</h3><ul class="ul" style="margin-top:8px">
+     <li><b>Platform margins and discount wars</b>; supply stopped to over-discounting platforms.</li>
+     <li><b>Appointment logistics</b> across 30 to 40 cities, with missed slots.</li>
+     <li><b>~90% of revenue from ghee</b>; a 2023 warehouse fire stopped Amazon exports.</li>
+     <li><b>Working capital</b> on a bootstrapped balance sheet; GCC expansion under way.</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec paper" id="c-npd" data-nav="New products">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">New products</span><h2>Four ghee-first launches, scored on <em>Durlabh's own three tests.</em></h2></div><p class="lede">His tests (Inc42, Oct 2026): <b>long-term positioning, the distribution opportunity, and depth against supply-chain complexity</b>. Green passes; amber needs work. Prices would be set with the team.</p></div>
+   <div class="npd n4" id="npdgrid"></div>
+  </div>
+ </section>
+
+ <section class="sec dark" id="c-plays" data-nav="KAM plays">
+  <div class="wrap">
+   <div class="sh"><div><span class="tag">What I would do</span><h2>Five key-account plays, <em>mapped to the KAM scorecard.</em></h2></div><p class="lede">Each play names the JD metric it moves, the evidence I already have, and the first 30 days.</p></div>
+   <div class="ptabs" data-tabs id="catplaytabs"></div>
+   <div id="catplays"></div>
+  </div>
+ </section>
+</div>
+
+<!-- ================= SHARED ================= -->
+<section class="sec paper" id="plan90">
+ <div class="wrap">
+  <div class="sh"><div><span class="tag">Both views · My first 90 days</span><h2>Stop the leaks first, <em>then build what compounds.</em></h2></div><p class="lede">One plan across the website and the key accounts, because <b>the same buyer moves between Meta, Blinkit, Amazon Now and the site.</b></p></div>
+  <div class="road">
+   <div class="card k"><h3><small>DAYS 1 TO 30</small>Fix</h3><ul class="ul"><li>Daily OSA and price-band sheet, by SKU, app and city</li><li>Fill rate, DOH and DN status pulled into one weekly view</li><li>Instamart decision: supply plan or clean delisting</li><li>Website: 8 product pages, one price, one discount; stale ads paused</li></ul></div>
+   <div class="card k"><h3><small>DAYS 31 TO 60</small>Build</h3><ul class="ul"><li>Brand-term defence on every app; ACOS and TCOS by SKU</li><li>Flipkart marketplace catalogue: A2 range and cow ghee</li><li>Gap lists to Zepto and BigBasket, backed by Blinkit sell-through</li><li>Ghee refill pilot with Gurugram milk customers</li></ul></div>
+   <div class="card k"><h3><small>DAYS 61 TO 90</small>Scale</h3><ul class="ul"><li>Read the Meta city holdout; move budget to what it proves</li><li>SKU and city expansion where OSA and fill rate hold</li><li>Courier-proof packs for Amazon glass and dolchis</li><li>Monthly review: fill rate, DOH, OSA, band compliance, DN recovery</li></ul></div>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+   <div class="card"><h3>Why me</h3><p style="font-size:16.5px">I work the way this page is built: <b>check every shelf, put a source on each claim, and keep guesses out.</b> I have run P&amp;L and supply chains in my family's industrial business, founded two consumer ventures, and studied category management and D2C growth in depth. I can sit between the growth team and the key accounts.</p></div>
+   <div class="card"><h3>How I worked</h3><p style="font-size:16.5px">Prices, stock and listings were read off live stores on <b>25 Nov 2026</b>; the site and Meta ads were re-checked on <b>28 Nov</b>. Revenue figures and channel shares are the founders' own. <b>Nothing on this page is a revenue estimate of mine.</b> Traffic figures are Similarweb's.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="sources" style="padding:36px 0">
+ <div class="wrap">
+  <h3 style="margin-bottom:12px">Sources</h3>
+  <ul class="srcs">
+   <li>Inc42, "How Barosi Is Building A ₹1,000 Cr ARR Ghee Empire In 10-Minute Economy", 20 Nov 2026.</li>
+   <li>Inc42, "Premium Staples Face Their Next Growth Test", 6 Oct 2026.</li>
+   <li>Inc42, "Blinkit Inventory Model: A Cure For The Cash Burn Problem?", Jul 2025.</li>
+   <li>Outlook Business, "Can Swiggy's Inventory Bet Put Instamart On the Road to Breakeven?", 20 Jul 2026.</li>
+   <li>StartupPedia, Barosi founder profile, 10 Oct 2026.</li>
+   <li>Durlabh Rawat, LinkedIn posts, mid to late 2026 (ARR, logistics, working capital, global market).</li>
+   <li>Business Today, Blinkit store count, 21 Oct 2026; dairy value-added cover story, 20 Jul 2026.</li>
+   <li>YourStory, Anveshan Series B, Jun 2026. IMARC Group, India Ghee Market 2025 to 2034.</li>
+   <li>Similarweb, shop.barosi.in, Aug to Oct 2026.</li>
+   <li>Meta Ad Library, Barosi and BarosiFarms pages, India, active ads, 25 and 28 Nov 2026.</li>
+   <li>Live storefront checks, 25 Nov 2026: shop.barosi.in, Blinkit, Zepto, Swiggy Instamart, BigBasket, Amazon.in, Flipkart. Site re-checked 28 Nov.</li>
+   <li>Instagram: @barosifarms and creator posts.</li>
+  </ul>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><img src="assets/img/logo-cream.png" alt="Barosi"><span>An independent proposal by Preetam Priyabrat for Barosi's Growth Manager and Key Account Manager roles. Not affiliated with Barosi.</span></div></footer>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dTitle"><div class="dlgh"><h3 id="dTitle"></h3><button type="button" id="dClose" aria-label="Close">×</button></div><div class="dlgb"><div id="dBody"></div><p class="pnote" id="dNote"></p></div></dialog>
+
+<script>
+const AD_IDS="1391757516212511 2588121551622268 3425929314243612 3171858196348200 4025813734382200 1962117404476608 1095777096281152 1379613247488501 1009680018696399 1933596254270062 3462018590643073 1641074580728214 1480310154189248 3358015934406869 1674978654028740 919493061208055 1963664040998845 1934374453898392 2231339014404872 1116114244746713 1672924964391498 1867840667705460 1156581026961686 2229235585139741 1407340438055711 4031162173852698 28916522178028209 2252166242038532 1641618914336599 4650507451901013 1855853185606178 1573306847636110 2187419138479054 1039481439188879 1125855340458946 1167403752526921 1481649694060453 1096515026548815 1942784536683290 4696835180636438 1138268095472503 1757442391986620 989807417519916 990617786995808 1138518862426122 1129805186469490 1605827717532512 1899113641515542 4567552586895954 1918410496205909 1353513516784611 2170039210271797 1036621822785260 4725936347694913 28626599303685171 1649800816626101 1693520229231568 1131345676549808 1684092409899906 2030637460978498 1571353478129976 1601128575145587 1892783271919881 3394563990727584 1157753370061686 2462028354328796 1676769514233375 2924248747932271 1142245971635684 2137136780227254 1768743640857780 2442904202909199 2933614313679449 1108850824857148 1696708848902098 2417613972385158 1547863870512523 1450485183349815 28929370526745473 2191960684770821 1928730958109523 1116953651181272 4449051968651906 1404084921807878 1973872806906727 1474594597950593 1631807618727340 1556198016342834 1965847404386199 1157985566692663 2242347253364137 1123374790480827 3025491291158641 1922818879083648 2070037933700732 1166583546308319 1777293650008459 1166672855868976 2166315740643917 1452508616454064 2028653158112781 1867512801045940 2131309821082302 1619580816566148 1336544931885276 1137495809052113 1177832368006856 1667850045001689 1905428337113420 1174308491614337 1537156035128331 1235793638837832 1785134535874691 2309009349640188 4459937254268136 1170181592126142 1440427571579825 2393397774764113 1122577320537943 1159269229809724 1680903073543832 1724246029417792".split(" ");
+const AD_CC="1,2,3,4,2,5,5,6,7,1,1,8,9,10,10,11,10,10,1,12,13,14,10,15,15,9,3,16,15,15,17,10,15,3,18,17,17,9,16,3,19,20,21,19,9,21,17,18,22,23,12,16,17,24,16,25,24,15,26,15,24,5,17,20,8,12,19,18,16,21,17,20,17,12,17,24,16,20,18,10,27,28,19,15,27,15,12,24,17,21,16,25,20,19,10,17,17,28,17,16,21,21,17,14,3,3,17,29,18,24,16,28,24,21,27,16,30,17,12,24,16,27".split(",");
+const R=n=>"₹"+Number(n).toLocaleString("en-IN");
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/"/g,"&quot;");
+function bars(el,rows,max,fmt){ if(!el) return; el.innerHTML=rows.map(([n,v,c,lab])=>`<div class="bar ${c||""}"><span>${n}</span><div class="tk"><i data-w="${(v/max*100).toFixed(1)}"></i></div><em>${lab||fmt(v)}</em></div>`).join(""); }
+
+/* ticker: founder-stated facts and my own checks only */
+(function(){const T=["₹180 Cr annual run rate (founder)","98% of Blinkit's dark stores","Amazon Now: #2 channel","Flipkart Minutes: #3 channel","28% of quick-commerce buyers reorder in month one","Tier II ~40% of sales","AOV ~₹1,100","122 live Meta ads, 0 mention an app","13 of 15 Instamart listings sold out","₹1,028 spread on one 5 L dolchi","Bootstrapped from ₹15 lakh","Goal: ₹1,000 Cr ARR"];
+ const h=T.map(t=>`<span>${t}</span>`).join(""); $("#ticker").innerHTML=h+h;})();
+
+/* ---------- VIEW 1: store ---------- */
+const STORE=[
+ ["p-desi1l","A2 Desi Cow Ghee 1 L",1660,1604,"Blinkit, Zepto, Amazon","The founder's best-seller. 43 of 122 ads link to this page.",""],
+ ["p-desi500","A2 Desi Cow Ghee 500 ml",875,799,"Blinkit, Zepto","₹76 more on the brand's own store than on Blinkit or Zepto.",""],
+ ["p-cow","Cow Ghee 1 L",1090,934,"Amazon","Sold out here, yet 14 live ads link to it, quoting ₹1,033.","SOLD OUT"],
+ ["p-desi5l","A2 Desi 5 L dolchi",7999,7247,"Blinkit","12 ads push it; Blinkit sells it for ₹752 less.",""],
+ ["p-desi25","A2 Desi 2.5 L dolchi",4160,4091,"Amazon","Ads quote ₹3,699; the page says ₹4,160.",""],
+ ["p-giftbox","1 L dolchi gift box",1899,2400,"Amazon","The one pack the site wins on price. 9 ads push it.",""],
+ ["p-cultured","Cultured Cow Ghee 500 ml",699,672,"Blinkit, Instamart","Instamart's only buyable Barosi line on 25 Nov.",""],
+ ["p-buffalo","A2 Buffalo Ghee 500 ml",699,619,"Flipkart","The 1 L shows two prices on the site: ₹1,279 and ₹1,372.",""],
+ ["p-mustard","Mustard Oil 1 L",299,299,"Amazon","An ad quotes ₹249; the site and Amazon say ₹299.",""],
+ ["p-honey","Multifloral Honey 500 g",499,369,"Amazon","₹130 above Amazon, ₹29 above Blinkit and Zepto.",""]
+];
+(function(){const g=$("#storegrid"); if(!g) return;
+ g.innerHTML=STORE.map(([img,n,site,low,where,flag,b])=>{const d=site-low;const txt=d>0?`+${R(d)} vs ${where}`:d<0?`${R(-d)} below ${where}`:`same as ${where}`;
+  return `<article class="pcard"><div class="im"><img loading="lazy" src="assets/img/${img}.jpg" alt="${esc(n)}">${b?`<span class="badge red">${b}</span>`:""}</div><div class="bd"><h4>${n}</h4><div class="prow"><b>${R(site)}</b><span class="vs">lowest app ${R(low)}</span></div><div class="prow"><span class="${d>0?"up":"dn"}" style="font-size:13.5px">${txt}</span></div><p class="flag">${flag}</p></div></article>`}).join("");})();
+
+/* ---------- scorecard ---------- */
+const SCORE=[
+ ["Acquisition","w","Weak","19,088","visits a month, down 35.7% month on month (Similarweb, Oct)",["Organic search 42% of visits, down 31% in a month","Paid search 29%","Paid social 0.58%, despite 122 live Meta ads"],"Creator partnership ads with an \"also on Blinkit, Zepto, Amazon Now\" exit; judge Meta on total sales with a city holdout."],
+ ["Conversion","w","Weak","48.8%","bounce rate · 39 seconds a visit (Similarweb)",["Single jars cost more than on the apps","29 product pages for about 8 products, with duplicate tiles","PURE10 shown as 10% and as 5%; advertised Cow Ghee 1 L sold out"],"Price parity on single jars; 8 product pages; one discount value everywhere."],
+ ["Retention","u","Untapped","28%","of quick-commerce buyers reorder in month one (Inc42), on the apps, not with Barosi",["No ghee subscription, though milk has run on subscription since 2016","10% of outgoing site clicks go to WhatsApp (Similarweb), an owned channel left idle","Nothing on the jar invites an app buyer to the brand"],"Ghee refill plan with WhatsApp reorder; QR on every jar to the batch lab report and refill."],
+ ["Order value","m","Mixed","₹1,100","average order; ₹200 to 300 higher on quick commerce (founder)",["Single jars are where the site loses to apps","Gift dolchi: ₹1,899 here, ₹2,400 on Amazon","Free delivery from ₹500 lets one jar ship alone"],"Lead with dolchis, family packs and gifts; free delivery from ₹999."]
+];
+(function(){const g=$("#scoregrid"); if(!g) return;
+ g.innerHTML=SCORE.map(([s,gc,gl,st,sm,ul,fx])=>`<div class="sc"><div class="lvl"><span>${s.toUpperCase()}</span><span class="grade ${gc}">${gl}</span></div><div class="stat">${st}<small>${sm}</small></div><ul>${ul.map(x=>`<li>${x}</li>`).join("")}</ul><p class="fix"><b>Fix:</b> ${fx}</p></div>`).join("");})();
+bars($("#swbars"),[["Organic search",42.42,""],["Paid search",29.31,"y"],["Direct",12.94,"c"],["Referrals (95% barosi.in)",9.92,"b"],["Display",1.92,"b"],["Organic social",1.62,"b"],["AI assistants",.64,"b"],["Paid social (Meta)",.58,"me"],["Email",.31,"b"]],45,v=>v.toFixed(1)+"%");
+
+/* ---------- Meta ads: all 122 ---------- */
+const CON={1:["price","\"Everyday meals deserve it\", ₹1,033"],2:["milk","Farm-fresh A2 milk"],3:["food","\"One spoon\": the texture"],4:["pack","Big pack"],5:["process","Jar close-up"],6:["price","\"Two jars, twice the goodness\", ₹1,299"],7:["milk","Milk bottle"],8:["process","At the farm"],9:["other","Honey"],10:["milk","A2 milk trial at ₹199"],11:["price","\"Pure food begins with pure ghee\""],12:["process","Inside the plant"],13:["festive","Festive mustard oil"],14:["food","Ghee on food"],15:["festive","\"This Diwali, gift a dolchi\""],16:["pack","\"Purani yaadon ka naya ghar\": 5 L"],17:["compare","\"Before you choose your ghee, know the difference\""],18:["process","\"What's the process behind our ghee?\""],19:["process","\"Bring home the goodness of tradition\""],20:["process","\"Real ghee isn't made in a hurry\": bilona"],21:["process","\"Know every step your ghee goes through\""],22:["festive","Festive sweets"],23:["pack","\"Why buy 1 jar?\" Family pack"],24:["price","\"Up to 20% off\" with PURE10"],25:["festive","\"This Diwali, make thoughtful choices\""],26:["pack","Ghee with every meal"],27:["food","\"Winter morning rituals\""],28:["reviews","\"Hear it from our customers\""],29:["pack","\"A 5 L dolchi lasts for months\""],30:["festive","Homemade mithai: buffalo ghee"]};
+const ANG={process:"Process and farm",compare:"Know the difference",pack:"Big packs",price:"Price and offers",festive:"Festive and gifting",milk:"Milk trial",food:"Food and winter",reviews:"Customer reviews",other:"Honey"};
+const PEOPLE=new Set([2,3,4,11,12,13,14,16,17,23,25,26,31,33,37,39,44,51,57,64,76,79,83,90,99,104,105,110,115,120]);
+const ADS=AD_IDS.map((id,i)=>{const c=+AD_CC[i];return {id,i,a:CON[c][0],t:CON[c][1],p:PEOPLE.has(i)};});
+(function(){const cnt={};ADS.forEach(x=>cnt[x.a]=(cnt[x.a]||0)+1);
+ const keys=Object.keys(ANG).sort((a,b)=>cnt[b]-cnt[a]);
+ bars($("#anglebars"),[...keys.map(k=>[ANG[k],cnt[k],k==="reviews"?"lo":""]),["Mentions an app",0,"lo"]],Math.max(...Object.values(cnt)),v=>v);
+ bars($("#destbars"),[["A2 Desi 1 L page",43,"y"],["Cow Ghee 1 L page (1 L sold out)",14,"me"],["5 L dolchi",12],["Ghee collection",11],["Gurugram milk and lead form",11,"b"],["Gift dolchi",9],["2.5 L dolchi",9],["Honey",4,"b"],["Other pages",9,"b"]],43,v=>v);
+ const g=$("#adgrid"),c=$("#adchips");
+ g.innerHTML=ADS.map(x=>`<a class="ad" data-a="${x.a}" data-p="${x.p?1:0}" href="https://www.facebook.com/ads/library/?id=${x.id}" target="_blank" rel="noopener"><div class="im"><img loading="lazy" src="assets/ads2/${x.id}.jpg" alt="${esc(x.t)}">${x.p?'<span class="pp">Person</span>':""}<span class="no">${x.i+1}</span></div><div class="c"><b>${ANG[x.a]}</b>${x.t}</div></a>`).join("");
+ c.innerHTML=[["all",`All ${ADS.length}`],["people",`Person on camera (${PEOPLE.size})`],...keys.map(k=>[k,`${ANG[k]} (${cnt[k]})`])].map(([k,l],j)=>`<button class="fchip" aria-pressed="${j===0}" data-k="${k}">${l}</button>`).join("");
+ c.addEventListener("click",e=>{const b=e.target.closest(".fchip"); if(!b) return; const k=b.dataset.k; c.querySelectorAll(".fchip").forEach(x=>x.setAttribute("aria-pressed",x===b)); g.querySelectorAll(".ad").forEach(a=>a.classList.toggle("hide",!(k==="all"||(k==="people"?a.dataset.p==="1":a.dataset.a===k))));});})();
+
+const REELS=[["DdnqgzBKfip","@shahanasfoodnation","19K","Makhandi halwa, 22 Sep"],["Dd9c1Moz48-","@hiraathome","19K","\"My mama approved it\", 1 Oct"],["Ddu3AZch5W-","@mind_my_plate","4.1K","Besan ramdana laddu, 25 Sep"],["DdtfVQ4SA14","@kyayaargauriiiii","2.2K","Dry-fruit ladoo, 25 Sep"],["Dc_I36RO7_T","@lifeofparul_","1.5K","Barosi honey daily, 7 Sep"],["Dd1eQXqJ6Ap","Creator collab","","Paratha: \"absolute goated ghee\""],["DeMXP_6sfiy","@barosifarms","43","Brand post, elders series, 7 Oct",1]];
+(function(){const r=$("#reels"); if(!r) return; r.innerHTML=REELS.map(([id,h,l,c,b])=>`<a class="reel${b?" br":""}" href="https://www.instagram.com/p/${id}/" target="_blank" rel="noopener"><img loading="lazy" src="assets/ig/${id}.jpg" alt="${esc(h+": "+c)}"><span><b>${l?l+" likes":"Recipe reel"}</b>${h}<br>${c}</span></a>`).join("");})();
+
+/* ---------- plays ---------- */
+const D2CPLAYS=[
+ {t:"Price parity, big-pack store",h:"Match the apps on single jars; win on dolchis, family packs and gifts",why:"Apps win single jars on speed, so a site that charges more for them loses twice. The site should never be the most expensive shelf for a jar, and should lead with what apps do badly: <b>2.5 L and 5 L dolchis, 3 × 1 L family packs, the gift dolchi</b> and corporate gifting.",
+  ev:["A2 500 ml: <b>₹875</b> on the site, ₹799 on Blinkit and Zepto","5 L dolchi: <b>₹7,999</b> on the site, ₹7,247 on Blinkit","Gift dolchi: <b>₹1,899</b> on the site, ₹2,400 on Amazon","Founder: AOV ~₹1,100, higher on quick commerce"],
+  steps:["Match the lowest public price on every single jar, 180 ml to 1 L.","Homepage and ads lead with dolchis, family packs and the gift dolchi.","Free delivery from ₹999 instead of ₹500.","Corporate and wedding gifting page with a WhatsApp quote button before the January wedding season."],kv:["Share of orders with a dolchi, family pack or gift","No single jar above the lowest app price","Price edits and one landing page"]},
+ {t:"One product, one page",h:"Merge 29 listings into 8 product pages with one price and one code",why:"The same ghee appears on several pages, two identical tiles sit side by side in search, the 1 L buffalo jar carries two prices, and PURE10 promises two different discounts. Each one makes a buyer stop and doubt.",
+  ev:["Search \"desi cow ghee\": <b>25 results</b>, duplicate ₹875 tiles","Buffalo 1 L: <b>₹1,279</b> and <b>₹1,372</b> on different pages","PURE10: <b>10%</b> in the banner, <b>5%</b> on the product","Bounce rate 48.8% (Similarweb)"],
+  steps:["8 product pages with size variants, plus combo, family pack and gift box bundles.","301-redirect old URLs so rankings and ad links carry over.","One discount value in every place it appears.","shop.barosi.in for products; barosi.in only for the Gurugram milk service."],kv:["Bounce rate and add-to-cart on merged pages","One page, one price, one code per product","Shopify time and a redirect map"]},
+ {t:"Ghee refill plan",h:"Turn the milk-subscription habit into a ghee refill plan",why:"Barosi has run a <b>milk subscription in Gurugram since 2016</b>, and households buy ghee every few weeks. A refill plan, priced below the apps with skip and pause on WhatsApp, keeps the repeat order without a platform margin.",
+  ev:["<b>28%</b> of quick-commerce buyers reorder in month one (Inc42)","Blinkit keeps <b>at least 25%</b> from newer brands (founder)","<b>10%</b> of outgoing site clicks go to WhatsApp (Similarweb)","No ghee subscription on the site today"],
+  steps:["Subscriptions on 500 ml and 1 L A2, every 4, 6 or 8 weeks.","A 1 L refill pouch for dolchi owners, so the steel can stays in the kitchen.","QR on every jar: batch lab report, festive recipes, WhatsApp opt-in.","Pilot with Gurugram milk subscribers, who already trust a Barosi doorstep delivery."],kv:["90-day second-order rate; plans alive at month 3","Pilot live in 45 days","Subscription app and a label reprint"]},
+ {t:"Ads with two exits",h:"Give every ad an app exit, and judge Meta on total sales",why:"All 122 ads send people to the site; none mention the apps where most jars are bought. Creators already beat the brand feed on Instagram. Add an app exit, use creators in ads, and measure Meta with a city holdout across site and app sales.",
+  ev:["<b>0 of 122</b> ads mention Blinkit, Zepto, Instamart, Amazon or Flipkart","<b>14 ads</b> link to a page whose 1 L pack is sold out","Paid social: <b>0.58%</b> of site visits (Similarweb)","Creator reels: <b>19K likes</b>; brand post: 43"],
+  steps:["Top creator reels become partnership ads.","Two exits: the site for big packs, \"in 10 minutes on Blinkit, Zepto, Amazon Now\" for singles.","Weekly check of ads against live prices and stock; pause stale Diwali and price ads.","City holdout: two matched cities with ads off for four weeks."],kv:["Sales lift across all channels, ad-on vs holdout","Meta's true contribution known by week 6","Creator usage fees; budget moved, not added"]}
+];
+const CATPLAYS=[
+ {t:"Availability first",jd:["Fill rate","DOH","OSA"],h:"One weekly view from PO to shelf, and a decision on Instamart",why:"Availability is the first thing a KAM owns. Blinkit is near perfect on shelf; Instamart is close to empty. The founder also says large carriers miss appointment slots, which turns into short supply and smaller future POs.",
+  ev:["Blinkit: <b>31 of 32</b> checks in stock; founder: 94.7% OSA","Instamart: <b>2 of 15</b> listings buyable","Founder: carriers charge <b>30 to 35%</b> for appointment deliveries and miss slots"],
+  steps:["One sheet: PO, dispatch, inward slot, fill rate and DOH by SKU and warehouse.","Weekly OSA audit on Blinkit, Zepto, Instamart, Amazon Now and Flipkart Minutes.","Instamart: find the real reason (terms, discounting or allocation); restock A2 or delist sold-out tiles.","Local transporters on the lanes with the most missed slots."],kv:["Fill rate, DOH and OSA by account","Instamart decided in 30 days","Category-manager time; logistics partner"]},
+ {t:"One price band",jd:["Competitor pricing","SKU margin"],h:"One selling-price band per pack, on every app",why:"Apps watch each other. When one is cheaper, the others ask the brand to fund a match. Today one 5 L dolchi spans more than ₹1,000 across apps, and Blinkit charges more in Mumbai than in Gurugram.",
+  ev:["5 L dolchi: <b>₹7,247</b> (Blinkit) to <b>₹8,275</b> (Amazon)","A2 1 L: <b>₹1,604</b> on three apps, <b>₹1,958</b> on BigBasket","Blinkit A2 1 L: ₹1,736 in Mumbai"],
+  steps:["Daily tracker: every SKU, every app, key cities.","A band from the lowest public price to +5%; outliers pulled in.","Channel-only packs (Danedar 750 ml, cultured 2 × 1 L) where a different price is intended.","A shared festive discount calendar on the split Barosi already uses."],kv:["SKU-app pairs outside the band each morning","Outliers back in band in 45 days","A tracker; margin on today's highest prices"]},
+ {t:"Own the brand search",jd:["ACOS","TCOS","ROI","Conversion"],h:"Defend the word \"Barosi\" first, then bid on the category",why:"Rivals buy the first results on Barosi's own name on three apps. Brand-term clicks are the cheapest clicks a brand can buy; losing them hands a ready buyer to Rosier or Anveshan.",
+  ev:["Blinkit \"barosi\": <b>Anveshan, Daichi, Natureland</b> ads below Barosi's","Flipkart \"barosi ghee\": <b>Rosier first</b>","Amazon \"barosi ghee\": five rivals sponsored"],
+  steps:["Brand-term campaigns on Blinkit, Zepto, Instamart, Amazon and Flipkart.","Track impressions, add-to-cart and conversion by SKU; cut what does not convert.","Then bid on \"a2 ghee\" where the price ladder makes Barosi the value pick.","Monthly ACOS and TCOS review with each account."],kv:["Barosi share of the first results on brand search","Brand terms defended on every app in 30 days","Ad budget within plan"]},
+ {t:"Expand with evidence",jd:["SKU expansion","City expansion","Category share"],h:"Send each app a gap list backed by sell-through",why:"On quick commerce the brand proposes and the category manager decides. Zepto carries 7 Barosi SKUs to Blinkit's 11, and Flipkart.com lists 2. Blinkit listed the 5 L dolchi only after site buyers showed demand.",
+  ev:["Zepto: <b>7 SKUs</b>; no cultured or buffalo ghee, no dolchis","Flipkart.com: <b>2 products</b>; Minutes is the #3 channel","Tier II: <b>~40%</b> of Barosi's sales (founder)"],
+  steps:["Zepto: 2.5 L and 5 L dolchis, cultured and buffalo ghee.","Flipkart marketplace: A2 range and cow ghee under one listing family.","BigBasket and FirstClub: range tests and gift boxes.","Offer a replacement before a category manager recalls a slow SKU."],kv:["Listed SKUs and live cities per account","Zepto gap list sent in 30 days","Listing fees, launch visibility, stock"]},
+ {t:"Stop the leaks",jd:["DN recovery","Provision sheet","SKU P&L"],h:"Damage, debit notes and deductions, closed every month",why:"Margin leaks quietly: broken jars on courier channels, unreconciled debit notes, and deductions finance learns about late. The founder's finance hire was asked to reconcile every marketplace, which says how much this matters.",
+  ev:["Amazon: <b>15%</b> of A2 ratings are 1 or 2 stars; broken glass, leaks, dented dolchis","Finance role: reconciliations across Blinkit, Amazon, Zepto, Instamart, BB, D2C (founder post)","PAT 2 to 3%, aiming for 8 to 9% (founder)"],
+  steps:["Courier-proof sleeves for glass and corner guards for dolchis.","Monthly DN reconciliation with each platform; dispute what is wrong.","Monthly provision sheet shared with finance.","SKU-level P&L by account, so slow or loss-making SKUs are seen early."],kv:["DN recovery, damage claims, SKU margin","Every account reconciled monthly","Packaging change; finance time"]}
+];
+function renderPlays(tabsEl,panelsEl,plays,pre){ if(!tabsEl) return;
+ tabsEl.setAttribute("role","tablist");
+ tabsEl.innerHTML=plays.map((p,i)=>`<button class="ctab" role="tab" id="${pre}t${i}" aria-controls="${pre}p${i}" aria-selected="${i===0}"><b>${i+1}</b>&nbsp;${p.t}</button>`).join("");
+ panelsEl.innerHTML=plays.map((p,i)=>`<div class="panel" role="tabpanel" id="${pre}p${i}" aria-labelledby="${pre}t${i}" ${i?"hidden":""}><div class="play"><div>${p.jd?`<div style="margin-bottom:8px">${p.jd.map(j=>`<span class="jd">${j}</span>`).join("")}</div>`:""}<h3 style="font-size:clamp(24px,2.2vw,32px);margin-bottom:10px">${p.h}</h3><p class="why">${p.why}</p><ol class="steps">${p.steps.map(s=>`<li>${s}</li>`).join("")}</ol></div><div><div class="maths"><h4>The evidence</h4><ul class="evid">${p.ev.map(e=>`<li>${e}</li>`).join("")}</ul></div><div class="kv"><div><small>WATCH</small><span>${p.kv[0]}</span></div><div><small>FIRST GOAL</small><span>${p.kv[1]}</span></div><div><small>NEEDS</small><span>${p.kv[2]}</span></div></div></div></div></div>`).join(""); }
+renderPlays($("#d2cplaytabs"),$("#d2cplays"),D2CPLAYS,"dp");
+renderPlays($("#catplaytabs"),$("#catplays"),CATPLAYS,"cp");
+
+/* ---------- VIEW 2: channels ---------- */
+const CHAN=[
+ {n:"Blinkit",c:"#F2C230",t:"#3A1B0B",img:"blinkit.jpg",cap:"Blinkit, search \"barosi\", DLF Cyber City, 25 Nov 2026",role:"The largest channel: 98% of Blinkit's 2,751 dark stores, 94.7% on-shelf (founder).",model:"Buys stock outright since its 2025 shift to an inventory-led model (Inc42).",nums:[["11","SKUs listed"],["31 of 32","in stock, three cities"],["₹1,604","A2 1 L; ₹1,736 in Mumbai"]],g:["Reach and speed across metros and Tier II","Near-perfect availability","Room for channel packs: Danedar 750 ml is Blinkit-only"],x:["Margin: keeps at least 25% from newer brands (founder)","Rivals advertise right below Barosi on its own name","Price changes by city"],do:"Defend the brand term, hold one price across cities, and use Blinkit sell-through as evidence for other apps."},
+ {n:"Amazon + Now",c:"#3A1B0B",t:"#fff",img:"amazon-search.jpg",cap:"Amazon.in, search \"barosi\", 25 Nov 2026",role:"With Flipkart Minutes, 34% of sales; Amazon Now is ~70% of Barosi's Amazon (founder).",model:"Marketplace on Amazon.in; Amazon Now delivers from dark stores.",nums:[["16","listings"],["10K+","Cow Ghee 1 L bought last month"],["4.0★","~3,400 ratings"]],g:["National reach and search-led stock-up","Amazon Now adds 10-minute delivery","\"Top 10 best-selling brand in ghee\" badge"],x:["Courier damage: 15% of A2 ratings are 1 or 2 stars","Five rivals sponsor \"barosi ghee\"","5 L dolchi at ₹8,275, the highest anywhere"],do:"Courier-proof packs, brand-term defence, and the 5 L back inside the price band."},
+ {n:"Flipkart + Minutes",c:"#8C4A16",t:"#fff",img:"flipkart.jpg",cap:"Flipkart.com, search \"barosi ghee\", 25 Nov 2026",role:"Flipkart Minutes is the #3 channel and ~74 to 75% of Barosi's Flipkart sales (founder).",model:"Marketplace on Flipkart.com; Minutes is quick commerce.",nums:[["2","products on Flipkart.com",1],["Rosier","first on \"barosi ghee\"",1],["₹619","buffalo 500 ml, lowest anywhere"]],g:["Minutes has grown into a top-three channel","The marketplace reaches Tier II, ~40% of Barosi's sales"],x:["No A2 jar, cow ghee or dolchi on the marketplace","Brand search taken by a rival's ads"],do:"List the A2 range and cow ghee on the marketplace, then defend the brand term."},
+ {n:"Zepto",c:"#6E1F2A",t:"#fff",img:"zepto.jpg",cap:"Zepto, DLF Cyber City, 25 Nov 2026",role:"Ranks behind Amazon Now and Flipkart Minutes (founder).",model:"Inventory-led model (Inc42).",nums:[["7","SKUs listed"],["7 of 7","in stock"],["4.2 to 4.7★","2,999 ratings"]],g:["Best-rated shelf; hand delivery protects glass","Carries regular cow ghee Blinkit does not"],x:["Thin range: no cultured or buffalo ghee, no dolchis, no pickle"],do:"Send a gap list backed by Blinkit sell-through, dolchis first."},
+ {n:"Instamart",c:"#B25601",t:"#fff",img:"instamart-soldout.jpg",cap:"Instamart, Barosi brand page, Gurugram, 25 Nov 2026",role:"Listed since June 2023.",model:"Marketplace; a move to inventory-led is proposed (Outlook Business, Jul 2026).",nums:[["15","listings"],["2 of 15","buyable, Gurugram and Bengaluru",1],["Sold out","A2 1 L at ₹1,604",1]],g:["An Instamart-only 2 × 1 L cultured pack","A festive ghee laddu box was listed"],x:["Every A2 pack sold out","Sold-out tiles still fill search and the brand page","Barosi has stopped supplying over-discounting platforms (Inc42, unnamed)"],do:"Decide on purpose: terms and a supply plan, or a clean delisting."},
+ {n:"BigBasket",c:"#3F6212",t:"#fff",img:"bigbasket.jpg",cap:"BigBasket, search \"barosi\", 25 Nov 2026",role:"\"BigBasket does very good numbers for us\" (founder).",model:"Commercial terms not public.",nums:[["11","SKUs listed"],["11 of 11","in stock"],["₹1,958","A2 1 L, ₹354 above other apps",1]],g:["Planned, full-basket shoppers at near-MRP prices","Only shelf with Sidr honey and mango pickle besides Instamart"],x:["Hero packs priced above every other app, which invites match requests"],do:"Bring hero packs into the band; use BigBasket for range tests."},
+ {n:"Exports, GCC",c:"#BB3D25",t:"#fff",img:"../img/p-desi500.jpg",cap:"A2 Desi Cow Ghee 500 ml",role:"GCC expansion under way with Channelplay Middle East; the founders visited 30+ Dubai stores (LinkedIn).",model:"Distributor-led in the GCC; a reseller sells Barosi in Australia.",nums:[["A$66","500 ml A2 on Swadesii, Australia"],["30+","Dubai stores visited"],["2023","fire stopped Amazon exports",1]],g:["NRI demand: US buyers on Amazon.in call it a taste of home","Founder cites Europe at 14% and the US at 9% of global ghee demand"],x:["Glass breaks in transit","Amazon exports not restarted since the fire (StartupPedia, Oct 2026)"],do:"Make one GCC distributor work first, in a tin or dolchi format; then Amazon Global."},
+ {n:"FirstClub",c:"#5A4A3C",t:"#fff",img:"../img/p-giftbox.jpg",cap:"Barosi's 1 L dolchi gift box",role:"Named a growth driver (founder).",model:"Curated quality-first quick commerce; prices in-app only.",nums:[["App","only, not checkable on web"],["Curated","small, premium range"],["Gifts","fit its shoppers"]],g:["High-income shoppers who match gifts and big packs","A natural launch shelf for new SKUs"],x:["Small range; little room for long tails","Could not audit listings from outside"],do:"Use FirstClub as the launch shelf for new SKUs and gift boxes."}
+];
+(function(){const g=$("#chgrid"); if(!g) return;
+ g.innerHTML=CHAN.map(c=>`<article class="ch"><div class="hd" style="background:${c.c};color:${c.t}"><h3>${c.n}</h3><button type="button" class="btn o" data-img="assets/proof/${c.img}" data-cap="${esc(c.cap)}">Screenshot</button></div><p class="role">${c.role}</p><p class="model">${c.model}</p><div class="nums">${c.nums.map(([a,b,bad])=>`<div><b class="${bad?"bad":""}">${a}</b><span>${b}</span></div>`).join("")}</div><div class="gb"><div class="g"><h4>Good at</h4><ul>${c.g.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="n"><h4>Not good at</h4><ul>${c.x.map(x=>`<li>${x}</li>`).join("")}</ul></div></div><div class="do"><small>KAM MOVE</small><p>${c.do}</p></div></article>`).join("");})();
+
+bars($("#osabars"),[["Blinkit (3 cities)",97,"g","31/32"],["Zepto",100,"g","7/7"],["BigBasket",100,"g","11/11"],["Flipkart.com",100,"b","2/2"],["Instamart",13,"me","2/15"]],100,v=>v);
+
+/* competitor lanes */
+(function(){const el=$("#lanes"); if(!el) return; const MIN=600,MAX=3400;
+ const L=[["Incumbents","dairy co-ops and FMCG","inc",[["Mother Dairy",679,"up"],["Patanjali",763,"dn"],["Gowardhan",879,""],["Dabur A2",1692,""]]],
+  ["Barosi","the affordable A2","us",[["Barosi Cow",934,""],["Barosi A2",1604,""]]],
+  ["New-age","funded D2C brands","",[["Country Delight",913,""],["Satvik",1349,"up"],["Kapiva",1350,"dn"],["Akshayakalpa",1651,"up"],["Anveshan",1898,"dn"],["Rosier",2142,"up"],["Truefarm",2652,""],["Two Brothers",3320,"dn"]]]];
+ el.innerHTML=L.map(([n,s,k,ds])=>`<div class="lane"><b>${n}<small>${s}</small></b><div class="track">${ds.map(([b,v,pos])=>{const p=(v-MIN)/(MAX-MIN)*100;const st=p>88?`right:0;left:auto;transform:translateY(-50%)`:p<8?`left:0;transform:translateY(-50%)`:`left:${p.toFixed(1)}%`;return `<span class="dot ${k} ${pos}" style="${st}">${b} ${R(v)}</span>`;}).join("")}</div></div>`).join("")+`<div class="axis"><span>₹ per litre</span><div><span>₹600</span><span>₹1,300</span><span>₹2,000</span><span>₹2,700</span><span>₹3,400</span></div></div><p class="src" style="margin-top:6px">Hero ghee price per litre on Amazon.in or Blinkit, 25 Nov 2026. Dabur A2 from its 500 ml at ₹846. Amul, Nandini and Aashirvaad were not price-checked.</p>`;})();
+
+/* assortment matrix */
+const MXC=["Website","Blinkit","Zepto","Instamart","BigBasket","Amazon","Flipkart"];
+const O=v=>({v,oos:1});
+const MX=[
+ {g:"A2 Desi Cow Ghee",n:"the hero: bilona, glass jar and steel dolchi",rows:[["180 ml","",240,224,224,O(240),300,null,null],["300 ml","",525,null,502,O(510),null,null,null],["500 ml","",875,799,799,O(849),null,816,null],["750 ml","Amazon pack",null,null,null,null,null,1453,null],["1 L","the founder's best-seller",1660,1604,1604,O(1604),1958,1604,null],["2 × 500 ml","",1685,null,null,O(1698),null,1632,null],["2 × 1 L","Instamart pack",null,null,null,O(3208),null,null,null],["2.5 L dolchi","",4160,4092,null,null,null,4091,null],["3 × 1 L","family pack",4985,null,null,null,null,4812,null],["5 L dolchi","",7999,7247,null,null,null,8275,null],["1 L dolchi gift box","",1899,null,null,null,null,2400,null]]},
+ {g:"Cow Ghee",n:"regular cow ghee: Amazon's volume driver",rows:[["453 g to 500 ml","",590,null,553,O(543),608,null,null],["750 ml Danedar","Blinkit pack",null,860,null,null,null,null,null],["1 L","10K+ a month on Amazon",O(1090),null,1006,null,1099,934,null],["2 × 500 ml","",null,null,null,O(1086),null,null,null],["2 × 1 L","",null,null,null,O(2012),null,null,null],["2.5 L dolchi","",2999,null,null,null,null,3199,null],["3 × 1 L","family pack",3099,null,null,null,null,null,null],["A2 + cow combo","",null,null,null,O(1855),null,null,null]]},
+ {g:"Cultured Cow Ghee",n:"the line Instamart still stocks",rows:[["500 ml","",699,672,null,672,null,null,null],["1 L","Blinkit price in Bengaluru",1372,1295,null,null,1584,null,null],["2 × 500 ml","",1390,null,null,null,null,null,null],["2 × 1 L","Instamart pack",null,null,null,2590,null,null,null],["3 × 1 L","",3861,null,null,null,null,null,null]]},
+ {g:"A2 Buffalo Ghee",n:"",rows:[["500 ml","",699,672,null,null,837,672,619],["1 L","site shows ₹1,279 and ₹1,372",1372,1312,null,null,1599,null,null],["2 × 500 ml","",1360,null,null,null,null,null,null],["3 × 1 L","",3742,null,null,null,null,null,null]]},
+ {g:"Honey, oils, pickles, festive",n:"",rows:[["Multifloral honey 350 g","",399,null,null,null,null,null,null],["Multifloral honey 500 g","",499,470,470,null,null,369,384],["Sidr honey 500 g","",null,null,null,O(287),570,null,null],["Mustard oil 1 L","",299,null,null,null,null,299,null],["Mustard oil 750 ml","₹587 a litre",null,null,null,null,440,null,null],["Groundnut oil 1 L","",359,null,null,null,null,349,null],["Lemon pickle 350 g","",319,352,null,O(318),399,274,null],["Mango pickle 300 g","",null,null,null,O(337),399,null,null],["Ghee laddu gift box 1.35 kg","Diwali 2026",null,null,null,O(999),null,null,null]]}
+];
+(function(){const t=$("#mx"); if(!t) return; const cnt=MXC.map(()=>0); let h=`<thead><tr><th>Product and pack</th>${MXC.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>`;
+ MX.forEach(g=>{h+=`<tr class="grp"><td colspan="8">${g.g}${g.n?`<span>${g.n}</span>`:""}</td></tr>`;
+  g.rows.forEach(r=>{const vals=r.slice(2).map(x=>x==null?null:(typeof x==="object"?x.v:x));const live=vals.filter(v=>v!=null);const mn=Math.min(...live),mx=Math.max(...live),only=live.length===1;
+   h+=`<tr><td>${r[0]}${r[1]?`<small>${r[1]}</small>`:""}</td>`;
+   r.slice(2).forEach((x,i)=>{if(x==null){h+=`<td class="x">·</td>`;return;} cnt[i]++; const v=typeof x==="object"?x.v:x,oos=typeof x==="object"&&x.oos; let c=""; if(only) c="ex"; else if(mn!==mx){if(v===mn)c="lo";else if(v===mx)c="hi";} if(oos)c+=" oos"; h+=`<td class="${c}" title="${MXC[i]}: ${R(v)}${oos?" (sold out)":""}">${R(v)}</td>`;});
+   h+="</tr>";});});
+ t.innerHTML=h+`<tr class="tot"><td>Packs listed</td>${cnt.map(n=>`<td>${n}</td>`).join("")}</tr></tbody>`;})();
+
+/* new products */
+const MK={
+ jar:(t,s,c="#F2C230")=>`<svg viewBox="0 0 110 136" aria-hidden="true"><ellipse cx="55" cy="126" rx="34" ry="5" fill="rgba(58,27,11,.18)"/><rect x="33" y="36" width="44" height="11" rx="3" fill="#7a5a3a"/><rect x="28" y="45" width="54" height="76" rx="13" fill="#F6C93A"/><rect x="28" y="63" width="54" height="36" fill="${c}"/><rect x="31" y="66" width="48" height="30" fill="none" stroke="#3A1B0B" stroke-width="1" stroke-dasharray="2 2"/><text x="55" y="78" text-anchor="middle" font-family="Bricolage,sans-serif" font-size="10" font-weight="800" fill="#3A1B0B">BAROSi</text><text x="55" y="90" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.8" font-weight="700" fill="#3A1B0B">${t}</text><text x="55" y="22" text-anchor="middle" font-family="Bricolage,sans-serif" font-size="13" font-weight="800" fill="#BB3D25">${s}</text></svg>`,
+ pouch:(t,s)=>`<svg viewBox="0 0 110 136" aria-hidden="true"><ellipse cx="55" cy="126" rx="34" ry="5" fill="rgba(58,27,11,.18)"/><path d="M30 32 H80 L87 118 Q55 125 23 118 Z" fill="#F2C230"/><rect x="30" y="27" width="50" height="8" rx="2" fill="#8C4A16"/><rect x="34" y="58" width="42" height="36" rx="3" fill="#FFF6DD"/><text x="55" y="73" text-anchor="middle" font-family="Bricolage,sans-serif" font-size="10" font-weight="800" fill="#3A1B0B">BAROSi</text><text x="55" y="85" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.8" font-weight="700" fill="#BB3D25">${t}</text><text x="55" y="19" text-anchor="middle" font-family="Bricolage,sans-serif" font-size="13" font-weight="800" fill="#BB3D25">${s}</text></svg>`,
+ box:(t,s)=>`<svg viewBox="0 0 110 136" aria-hidden="true"><ellipse cx="55" cy="126" rx="38" ry="5" fill="rgba(58,27,11,.18)"/><path d="M18 54 L92 54 L92 118 L18 118 Z" fill="#6E1F2A"/><path d="M18 54 L55 40 L92 54 Z" fill="#8a2d3a"/><rect x="29" y="67" width="52" height="34" rx="3" fill="#FFF6DD"/><circle cx="41" cy="84" r="7" fill="#F2C230"/><circle cx="55" cy="84" r="7" fill="#d9a441"/><circle cx="69" cy="84" r="7" fill="#F2C230"/><text x="55" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.8" font-weight="700" fill="#F2C230">${t}</text><text x="55" y="27" text-anchor="middle" font-family="Bricolage,sans-serif" font-size="13" font-weight="800" fill="#BB3D25">${s}</text></svg>`,
+ tin:(t,s)=>`<svg viewBox="0 0 110 136" aria-hidden="true"><ellipse cx="55" cy="126" rx="32" ry="5" fill="rgba(58,27,11,.18)"/><rect x="27" y="40" width="56" height="82" rx="6" fill="#C9C3B6"/><rect x="25" y="36" width="60" height="9" rx="3" fill="#9E978A"/><rect x="27" y="62" width="56" height="38" fill="#F2C230"/><text x="55" y="78" text-anchor="middle" font-family="Bricolage,sans-serif" font-size="10" font-weight="800" fill="#3A1B0B">BAROSi</text><text x="55" y="90" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.8" font-weight="700" fill="#3A1B0B">${t}</text><text x="55" y="24" text-anchor="middle" font-family="Bricolage,sans-serif" font-size="13" font-weight="800" fill="#BB3D25">${s}</text></svg>`
+};
+const NPD=[
+ {n:"A2 ghee trial jar, 100 ml",p:"For first-time A2 buyers on quick commerce",d:"A low-risk first purchase that leads to the 1 L jar. Small packs suit 10-minute baskets.",t:["g","g","g"],v:MK.jar("A2 DESI · 100 ml","TRIAL")},
+ {n:"Festive ghee laddu box",p:"Already made: listed on Instamart for Diwali 2026",d:"Creators make laddus with Barosi every festival. Make it a seasonal SKU for Lohri, Holi and Diwali on every app.",t:["g","g","m"],v:MK.box("GHEE LADDU · 1.35 kg","LIVE"),live:1},
+ {n:"1 L refill pouch",p:"For dolchi and jar owners, on subscription",d:"Lighter to ship than glass, fewer breakages, and the anchor for the refill plan.",t:["g","m","g"],v:MK.pouch("A2 REFILL 1 L","REFILL")},
+ {n:"Export tin, 500 ml",p:"For the GCC push and the US",d:"Glass breaks in transit. A tin travels, stacks, and suits importers and Amazon Global.",t:["g","m","g"],v:MK.tin("A2 DESI · 500 ml","EXPORT")}
+];
+(function(){const g=$("#npdgrid"); if(!g) return; const L=["Positioning","Distribution","Supply chain"];
+ g.innerHTML=NPD.map(x=>`<div class="nc${x.live?" live":""}"><div class="vis">${x.v}</div><div><h4>${x.n}</h4><div class="pr">${x.p}</div><p>${x.d}</p><div class="tests">${x.t.map((s,i)=>`<span class="${s==="m"?"m":""}">${L[i]}</span>`).join("")}</div></div></div>`).join("");})();
+
+/* ---------- proof viewer ---------- */
+const PROOF={
+ price:{t:"Same jar, different prices",i:[["d2c-5l.jpg","shop.barosi.in: 5 L dolchi ₹7,999"],["blinkit.jpg","Blinkit, Gurugram: 5 L ₹7,247, A2 500 ml ₹799"],["zepto.jpg","Zepto, Gurugram: A2 500 ml ₹799"],["bigbasket.jpg","BigBasket: A2 1 L ₹1,958"]],n:"Screenshots taken 25 Nov 2026; site re-checked 28 Nov."},
+ dup:{t:"Duplicate tiles in site search",i:[["d2c-duplicates.jpg","Search \"desi cow ghee\": 25 results, two identical ₹875 Barosi Desi Cow Ghee tiles side by side"]],n:"shop.barosi.in, 28 Nov 2026."},
+ buff:{t:"One buffalo jar, two prices",i:[["d2c-buff1279.jpg","/products/a2-buffalo-ghee: 1 Ltr at ₹1,279"],["d2c-buff1372.jpg","/products/a2-buffalo-ghee-1l: ₹1,372"]],n:"shop.barosi.in, 28 Nov 2026. A third page, a2-buffalo-ghee-1-l, also shows ₹1,372."},
+ pure10:{t:"PURE10: 10% or 5%?",i:[["d2c-5l.jpg","Banner: \"Get 10% OFF with code PURE10\". Box: \"Get an extra 5% OFF\""],["d2c-soldout.jpg","Cow Ghee 1 L page: the same 5% box under the 10% banner"]],n:"shop.barosi.in, 25 and 28 Nov 2026."},
+ cow:{t:"The advertised page cannot sell its 1 L",i:[["d2c-cow1l.jpg","Cow Ghee page title still reads \"Cow Ghee 1 Litre ₹1,033\""],["d2c-soldout.jpg","Select 1 L: SOLD OUT"]],n:"shop.barosi.in, 28 Nov 2026. 14 live Meta ads link to this page."},
+ dolchi:{t:"Dolchi ratings on Barosi's own site",i:[["d2c-dolchi25-reviews.jpg","2.5 L dolchi: 2.87 out of 5 from 15 reviews; 7 five-star, 8 one-star"],["d2c-dolchi5-reviews.jpg","5 L dolchi: 3.7 from 10 reviews; latest is a 1-star for an order not delivered after 40 days"]],n:"shop.barosi.in review widgets, 28 Nov 2026."},
+ search:{t:"Rivals on Barosi's own searches",i:[["flipkart.jpg","Flipkart, \"barosi ghee\": two sponsored Rosier jars first"],["blinkit.jpg","Blinkit, \"barosi\": Anveshan, Daichi and Natureland ads in row two"]],n:"On Amazon, \"barosi ghee\" also showed sponsored Rosier, Namakwali, Anveshan, Two Brothers and Satvik listings, 25 Nov 2026."},
+ ig:{t:"@barosifarms on Instagram",i:[["ig-profile.jpg","73.5K followers, 900 posts, Linktree in bio"]],n:"25 Nov 2026."}
+};
+const dlg=$("#dlg"),dB=$("#dBody"),dT=$("#dTitle"),dN=$("#dNote");
+function openD(){dlg.showModal?dlg.showModal():dlg.setAttribute("open","");}
+function proof(k){const p=PROOF[k]; if(!p) return; dT.textContent=p.t; dB.innerHTML=`<div class="pimgs">${p.i.map(([f,c])=>`<figure><a href="assets/proof/${f}" target="_blank" rel="noopener"><img src="assets/proof/${f}" alt="${esc(c)}"></a><figcaption>${c}</figcaption></figure>`).join("")}</div>`; dN.textContent=p.n; openD();}
+$("#dClose").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg) dlg.close();});
+
+/* ---------- views, tabs, nav ---------- */
+const VIEWS={d2c:$("#v-d2c"),cat:$("#v-cat")};
+function animate(root){(root||document).querySelectorAll("[data-anim]").forEach(el=>{if(el.offsetParent===null||el.dataset.done) return; const r=el.getBoundingClientRect(); if(r.top>innerHeight*1.1) return; el.dataset.done=1; el.querySelectorAll("[data-w]").forEach(i=>i.style.width=i.dataset.w+"%");});}
+function buildNav(v){const n=$("#secnav"); n.innerHTML=[...VIEWS[v].querySelectorAll("section[data-nav]")].map(s=>`<a href="#${s.id}">${s.dataset.nav}</a>`).join("");}
+function setView(v,scroll){ if(!VIEWS[v]) v="d2c"; Object.entries(VIEWS).forEach(([k,el])=>el.hidden=k!==v);
+ document.querySelectorAll(".views button").forEach(b=>b.setAttribute("aria-selected",b.dataset.view===v));
+ buildNav(v); history.replaceState(null,"","#"+v);
+ if(scroll) VIEWS[v].scrollIntoView({behavior:"smooth"});
+ requestAnimationFrame(()=>animate(VIEWS[v])); onScroll(); }
+document.addEventListener("click",e=>{
+ const v=e.target.closest("[data-view],[data-goview]"); if(v){e.preventDefault(); setView(v.dataset.view||v.dataset.goview,true); return;}
+ const p=e.target.closest("[data-proof]"); if(p){proof(p.dataset.proof); return;}
+ const im=e.target.closest("[data-img]"); if(im){dT.textContent=im.dataset.cap; dB.innerHTML=`<img src="${im.dataset.img}" alt="${esc(im.dataset.cap)}" style="width:100%;border-radius:12px">`; dN.textContent=""; openD(); return;}
+ const t=e.target.closest("[role=tablist] .ctab"); if(t){const list=t.parentElement; list.querySelectorAll(".ctab").forEach(x=>{const on=x===t; x.setAttribute("aria-selected",on); document.getElementById(x.getAttribute("aria-controls")).hidden=!on;}); return;}
+});
+document.addEventListener("keydown",e=>{const t=e.target.closest&&e.target.closest("[role=tablist] .ctab"); if(!t||!["ArrowRight","ArrowLeft"].includes(e.key)) return; const all=[...t.parentElement.querySelectorAll(".ctab")]; let i=all.indexOf(t)+(e.key==="ArrowRight"?1:-1); i=(i+all.length)%all.length; all[i].focus(); all[i].click();});
+const prog=$("#prog");
+function onScroll(){const h=document.documentElement; prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+ const links=[...document.querySelectorAll("#secnav a")]; let cur=null; links.forEach(a=>{const s=document.querySelector(a.getAttribute("href")); if(s&&s.getBoundingClientRect().top<140) cur=a;}); links.forEach(a=>a.classList.toggle("on",a===cur)); animate(); }
+addEventListener("scroll",onScroll,{passive:true});
+const start=(location.hash||"").replace("#","");
+setView(start==="cat"?"cat":"d2c",false);
+if(matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll(".bar .tk i").forEach(i=>i.style.transition="none");
+
+</script>
+</body>
+</html>
